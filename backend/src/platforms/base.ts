@@ -5,6 +5,7 @@ export interface StockResult {
   available: boolean;
   price?: number;
   currency?: string;
+  imageUrl?: string;
   stockLevel?: 'in_stock' | 'low_stock' | 'out_of_stock' | 'unknown';
   checkedAt: string;
   error?: string;
