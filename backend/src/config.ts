@@ -64,10 +64,21 @@ export function loadConfig(): Config {
   try {
     if (fs.existsSync(CONFIG_PATH)) {
       const fileConfig = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf-8'));
-      return { ...DEFAULT_CONFIG, ...fileConfig };
+      const loaded = { ...DEFAULT_CONFIG, ...fileConfig } as Config;
+      const pincode = process.env.HOTWHEELS_PINCODE;
+      if (pincode) {
+        loaded.defaultPincode = pincode;
+        loaded.products = loaded.products.map(product => ({ ...product, pincode }));
+      }
+      return loaded;
     }
   } catch (error) {
     console.warn('Failed to load config, using defaults:', error);
+  }
+  const pincode = process.env.HOTWHEELS_PINCODE;
+  if (pincode) {
+    DEFAULT_CONFIG.defaultPincode = pincode;
+    DEFAULT_CONFIG.products = DEFAULT_CONFIG.products.map(product => ({ ...product, pincode }));
   }
   return DEFAULT_CONFIG;
 }
