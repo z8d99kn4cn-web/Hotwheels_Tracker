@@ -3,7 +3,7 @@ import { checkAllPlatforms } from './platforms';
 import { sendTelegramMessage, formatStockAlert, formatStatusChangeAlert, formatPeriodicSummary, formatPriceThresholdAlert } from './notifiers/telegram';
 import { loadStatus, saveStatus, updateStatus, getPreviousResults } from './storage/status';
 import { StockResult } from './platforms/base';
-import { sendNtfyMessage, formatNtfyRestock } from './notifiers/ntfy';
+import { sendNtfyMessage, formatNtfyRestock, getHotWheelsHighlight } from './notifiers/ntfy';
 
 async function main() {
   console.log('🚀 Starting Hot Wheels stock check...');
@@ -53,6 +53,15 @@ async function main() {
             product.urls[available.platform],
             available.imageUrl
           );
+          const highlight = getHotWheelsHighlight(available.productName || product.name);
+          if (highlight) {
+            await sendNtfyMessage(
+              `⭐ HOT WHEELS COLLECTOR ALERT: ${highlight}!`,
+              `🔥 HIGH-INTEREST FIND: ${available.productName || product.name}\\n\\nStore: ${available.platform.toUpperCase()}\\nPrice: ${available.price !== undefined ? `₹${available.price.toLocaleString('en-IN')}` : 'Price unavailable'}\\nPincode: ${product.pincode}\\n\\nThis is one of your highlighted collector categories.`,
+              product.urls[available.platform],
+              available.imageUrl
+            );
+          }
         }
       }
       if (config.telegram.enabled && product.notifyOnRestock) {
