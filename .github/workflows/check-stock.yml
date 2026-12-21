@@ -5,12 +5,6 @@ permissions:
 
 on:
   workflow_dispatch:
-    inputs:
-      test_ntfy:
-        description: 'Send a test notification to your iPhone (works even when no products are in stock)'
-        required: false
-        type: boolean
-        default: false
   push:
     branches:
       - feature/iphone-ntfy-alerts
@@ -31,9 +25,6 @@ jobs:
       # iPhone push notifications via ntfy (set NTFY_TOPIC in GitHub Secrets)
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       HOTWHEELS_PINCODE: '560064'
-      TEST_NTFY_ENABLED: ${{ github.event_name == 'workflow_dispatch' && inputs.test_ntfy }}
-      TEST_NTFY_PRODUCT_ID: 'firstcry-batmobile-test'
-
       # Optional Telegram notifications
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -62,67 +53,6 @@ jobs:
           cd backend
           npm run build
 
-      - name: Send sample Zepto product notification
-        if: github.event_name == 'workflow_dispatch' && inputs.test_ntfy
-        env:
-          PRODUCT_URL: https://www.zepto.com/pn/hot-wheels-premium-toy-car-164-scale-kousoku-team-transport-hauler-honda-civic-type-r/pvid/2d9561bc-9c23-4e19-9309-9d8b507025c5?marketplaceType=SUPER_SAVER
-        run: |
-          python3 <<'PY'
-          import json
-          import os
-          import urllib.request
-          import urllib.error
-
-          topic = os.environ.get("NTFY_TOPIC", "").strip()
-          if not topic:
-              raise SystemExit("NTFY_TOPIC secret is empty")
-
-          # Accept either a bare topic name or a full ntfy.sh topic URL.
-          for prefix in ("https://ntfy.sh/", "http://ntfy.sh/"):
-              if topic.startswith(prefix):
-                  topic = topic[len(prefix):]
-                  break
-          topic = topic.strip("/")
-          if not topic or "/" in topic or " " in topic:
-              raise SystemExit("NTFY_TOPIC must be a topic name, not a malformed URL")
-
-          url = "https://ntfy.sh/" + topic
-          body = (
-              "TEST NOTIFICATION — Hot Wheels Kousoku Team Transport Hauler "
-              "Honda Civic Type R. Delivery test only; stock is not confirmed."
-          ).encode("utf-8")
-          request = urllib.request.Request(
-              url,
-              data=body,
-              method="POST",
-              headers={
-                  "Title": "ZEPTO HOT WHEELS ALERT (TEST)",
-                  "Priority": "urgent",
-                  "Tags": "hot_wheels,white_check_mark",
-                  "Click": os.environ["PRODUCT_URL"],
-                  "Content-Type": "text/plain; charset=utf-8",
-                  "User-Agent": "HotWheels-Tracker-GitHub-Actions"
-              }
-          )
-          try:
-              with urllib.request.urlopen(request, timeout=30) as response:
-                  result = json.loads(response.read().decode("utf-8"))
-                  print("ntfy HTTP status:", response.status)
-                  print("ntfy accepted message:", json.dumps({
-                      "id": result.get("id"),
-                      "time": result.get("time"),
-                      "event": result.get("event"),
-                      "topic": result.get("topic")
-                  }))
-                  if response.status < 200 or response.status >= 300:
-                      raise SystemExit("ntfy did not accept the notification")
-          except urllib.error.HTTPError as error:
-              print("ntfy HTTP error:", error.code, error.read().decode("utf-8", "replace"))
-              raise
-          except Exception as error:
-              print("ntfy request failed:", repr(error))
-              raise
-          PY
       - name: Create storage directory
         run: mkdir -p backend/storage
 
@@ -296,7 +226,7 @@ jobs:
           const fs = require('fs');
           const file = 'backend/storage/config.json';
           const config = JSON.parse(fs.readFileSync(file, 'utf8'));
-          const submitted = [{"id":"blinkit-1494358","name":"Hot Wheels (Blinkit 1494358)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1494358"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1494275","name":"Hot Wheels (Blinkit 1494275)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1494275"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1454828","name":"Hot Wheels (Blinkit 1454828)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1454828"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-773354","name":"Hot Wheels (Blinkit 773354)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/773354"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1454883","name":"Hot Wheels (Blinkit 1454883)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1454883"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1404184","name":"Hot Wheels (Blinkit 1404184)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1404184"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1441135","name":"Hot Wheels (Blinkit 1441135)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1441135"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"zepto-supra-x1631","name":"Hot Wheels Fast & Furious Toyota Supra X1631","pincode":"560064","urls":{"zepto":"https://www.zepto.com/pn/hot-wheels-fast-furious-toyota-supra-x1631-164-scale-die-cast-toy-car-with-elevated-deco-execution/pvid/09e71825-0fd9-4165-9c22-810bb44739c8?marketplaceType=SUPER_SAVER"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"zepto-supra-premium","name":"Hot Wheels Toyota Supra Premium Fast & Furious","pincode":"560064","urls":{"zepto":"https://www.zepto.com/pn/hot-wheels-toyota-supra-premium-fast-furious-164-scale-die-cast-car-for-collectors/pvid/1870ce56-d9b7-429d-8924-4f6f427f9e60?marketplaceType=SUPER_SAVER"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-ferrari-308-gts","name":"Hot Wheels Ferrari 308 GTS","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-33-250-red/25052440/product-detail"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-porsche-911-turbo-cabriolet","name":"Hot Wheels Porsche 911 Turbo Cabriolet","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-turbo-cabriolet-die-cast-car-silver-with-black/25045680/product-detail?ref=wishlink"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-batmobile-test","name":"Hot Wheels Batmobile Batman Series (Test)","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-batmobile-batman-series-die-cast-model-purple/25045654/product-detail"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-ford-gt40","name":"Hot Wheels Ford GT40","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black/25052763/product-detail"},"checkIntervalMinutes":10,"notifyOnRestock":true}];
+          const submitted = [{"id":"blinkit-1494358","name":"Hot Wheels (Blinkit 1494358)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1494358"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1494275","name":"Hot Wheels (Blinkit 1494275)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1494275"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1454828","name":"Hot Wheels (Blinkit 1454828)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1454828"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-773354","name":"Hot Wheels (Blinkit 773354)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/773354"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1454883","name":"Hot Wheels (Blinkit 1454883)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1454883"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1404184","name":"Hot Wheels (Blinkit 1404184)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1404184"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1441135","name":"Hot Wheels (Blinkit 1441135)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1441135"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"zepto-supra-x1631","name":"Hot Wheels Fast & Furious Toyota Supra X1631","pincode":"560064","urls":{"zepto":"https://www.zepto.com/pn/hot-wheels-fast-furious-toyota-supra-x1631-164-scale-die-cast-toy-car-with-elevated-deco-execution/pvid/09e71825-0fd9-4165-9c22-810bb44739c8?marketplaceType=SUPER_SAVER"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"zepto-supra-premium","name":"Hot Wheels Toyota Supra Premium Fast & Furious","pincode":"560064","urls":{"zepto":"https://www.zepto.com/pn/hot-wheels-toyota-supra-premium-fast-furious-164-scale-die-cast-car-for-collectors/pvid/1870ce56-d9b7-429d-8924-4f6f427f9e60?marketplaceType=SUPER_SAVER"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-ferrari-308-gts","name":"Hot Wheels Ferrari 308 GTS","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-33-250-red/25052440/product-detail"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-porsche-911-turbo-cabriolet","name":"Hot Wheels Porsche 911 Turbo Cabriolet","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-turbo-cabriolet-die-cast-car-silver-with-black/25045680/product-detail?ref=wishlink"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-ford-gt40","name":"Hot Wheels Ford GT40","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black/25052763/product-detail"},"checkIntervalMinutes":10,"notifyOnRestock":true}];
           const byId = new Map((config.products || []).map(product => [product.id, product]));
           for (const product of submitted) byId.set(product.id, { ...byId.get(product.id), ...product });
           config.products = [...byId.values()];
