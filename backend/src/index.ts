@@ -3,6 +3,7 @@ import { checkAllPlatforms } from './platforms';
 import { sendTelegramMessage, formatStockAlert, formatStatusChangeAlert, formatPeriodicSummary, formatPriceThresholdAlert } from './notifiers/telegram';
 import { loadStatus, saveStatus, updateStatus, getPreviousResults } from './storage/status';
 import { StockResult } from './platforms/base';
+import { sendNtfyMessage, formatNtfyRestock } from './notifiers/ntfy';
 
 async function main() {
   console.log('🚀 Starting Hot Wheels stock check...');
@@ -43,6 +44,9 @@ async function main() {
     if (restockAlert) {
       console.log(`   🚨 RESTOCK DETECTED!`);
       anyRestocked = true;
+      if (product.notifyOnRestock) {
+        await sendNtfyMessage('🔥 Hot Wheels restock!', formatNtfyRestock(results.filter(r => r.available), product.name, product.pincode));
+      }
       if (config.telegram.enabled && product.notifyOnRestock) {
         await sendTelegramMessage({
           chat_id: config.telegram.chatId,
@@ -64,6 +68,7 @@ async function main() {
         console.log(`   🎯 PRICE THRESHOLD MET on ${priceThresholdResults.length} platform(s)!`);
         
         const priceAlert = formatPriceThresholdAlert(priceThresholdResults, product.name, product.targetPrice);
+        await sendNtfyMessage('💸 Hot Wheels price alert!', priceAlert.replace(/<[^>]*>/g, ''));
         if (config.telegram.enabled) {
           await sendTelegramMessage({
             chat_id: config.telegram.chatId,
