@@ -62,6 +62,21 @@ jobs:
           cd backend
           npm run build
 
+      - name: Send direct ntfy test notification
+        if: github.event_name == 'workflow_dispatch' && inputs.test_ntfy
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then
+            echo "::error::NTFY_TOPIC secret is missing"
+            exit 1
+          fi
+          curl -fsS \
+            -H "Title: Hot Wheels tracker test" \
+            -H "Priority: high" \
+            -H "Tags: hot_wheels,white_check_mark" \
+            -d "Test notification successful. Your iPhone is connected to the Hot Wheels tracker." \
+            "https://ntfy.sh/$NTFY_TOPIC"
+          echo "Test notification sent to ntfy."
+
       - name: Create storage directory
         run: mkdir -p backend/storage
 
