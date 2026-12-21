@@ -2,21 +2,30 @@ import { StockResult } from '../platforms/base';
 
 const topic = process.env.NTFY_TOPIC || '';
 
-export async function sendNtfyMessage(title: string, message: string, clickUrl?: string): Promise<boolean> {
+export async function sendNtfyMessage(
+  title: string,
+  message: string,
+  clickUrl?: string,
+  imageUrl?: string
+): Promise<boolean> {
   if (!topic) {
     console.log('ntfy topic not configured, skipping iPhone notification');
     return false;
   }
 
   try {
+    const headers: Record<string, string> = {
+      'Title': title,
+      'Priority': 'urgent',
+      'Tags': 'hot_wheels,rotating_light',
+    };
+    if (clickUrl) headers['Click'] = clickUrl;
+    // ntfy downloads this public product image and previews it in supported iOS app versions.
+    if (imageUrl && /^https:\/\//i.test(imageUrl)) headers['Attach'] = imageUrl;
+
     const response = await fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, {
       method: 'POST',
-      headers: {
-        'Title': title,
-        'Priority': 'urgent',
-        'Tags': 'hot_wheels,rotating_light',
-        ...(clickUrl ? { 'Click': clickUrl } : {}),
-      },
+      headers,
       body: message,
     });
     if (!response.ok) {
