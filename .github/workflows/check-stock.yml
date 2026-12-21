@@ -9,7 +9,7 @@ on:
     branches:
       - feature/iphone-ntfy-alerts
   schedule:
-    # Run every 10 minutes (adjust as needed)
+    # Run every 5 minutes
     - cron: '*/5 * * * *'
 
 jobs:
@@ -83,7 +83,7 @@ jobs:
                     name: "Hot Wheels (Blinkit 1494358)",
                     pincode: "560064",
                     urls: { blinkit: "https://blinkit.com/prn/x/prid/1494358" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -91,7 +91,7 @@ jobs:
                     name: "Hot Wheels (Blinkit 1494275)",
                     pincode: "560064",
                     urls: { blinkit: "https://blinkit.com/prn/x/prid/1494275" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -99,7 +99,7 @@ jobs:
                     name: "Hot Wheels (Blinkit 1454828)",
                     pincode: "560064",
                     urls: { blinkit: "https://blinkit.com/prn/x/prid/1454828" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -107,7 +107,7 @@ jobs:
                     name: "Hot Wheels (Blinkit 773354)",
                     pincode: "560064",
                     urls: { blinkit: "https://blinkit.com/prn/x/prid/773354" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -115,7 +115,7 @@ jobs:
                     name: "Hot Wheels (Blinkit 1454883)",
                     pincode: "560064",
                     urls: { blinkit: "https://blinkit.com/prn/x/prid/1454883" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -123,7 +123,7 @@ jobs:
                     name: "Hot Wheels (Blinkit 1404184)",
                     pincode: "560064",
                     urls: { blinkit: "https://blinkit.com/prn/x/prid/1404184" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -131,7 +131,7 @@ jobs:
                     name: "Hot Wheels (Blinkit 1441135)",
                     pincode: "560064",
                     urls: { blinkit: "https://blinkit.com/prn/x/prid/1441135" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -139,7 +139,7 @@ jobs:
                     name: "Hot Wheels Fast & Furious Toyota Supra X1631",
                     pincode: "560064",
                     urls: { zepto: "https://www.zepto.com/pn/hot-wheels-fast-furious-toyota-supra-x1631-164-scale-die-cast-toy-car-with-elevated-deco-execution/pvid/09e71825-0fd9-4165-9c22-810bb44739c8?marketplaceType=SUPER_SAVER" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -147,7 +147,7 @@ jobs:
                     name: "Hot Wheels Toyota Supra Premium Fast & Furious",
                     pincode: "560064",
                     urls: { zepto: "https://www.zepto.com/pn/hot-wheels-toyota-supra-premium-fast-furious-164-scale-die-cast-car-for-collectors/pvid/1870ce56-d9b7-429d-8924-4f6f427f9e60?marketplaceType=SUPER_SAVER" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -155,7 +155,7 @@ jobs:
                     name: "Hot Wheels Ferrari 308 GTS",
                     pincode: "560064",
                     urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-33-250-red/25052440/product-detail" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -163,7 +163,7 @@ jobs:
                     name: "Hot Wheels Porsche 911 Turbo Cabriolet",
                     pincode: "560064",
                     urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-turbo-cabriolet-die-cast-car-silver-with-black/25045680/product-detail?ref=wishlink" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
                   },
                   {
@@ -171,9 +171,49 @@ jobs:
                     name: "Hot Wheels Ford GT40",
                     pincode: "560064",
                     urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black/25052763/product-detail" },
-                    checkIntervalMinutes: 10,
+                    checkIntervalMinutes: 5,
                     notifyOnRestock: true
-                  },],
+                  },
+                  {
+                    id: "firstcry-dark-knight-batmobile-24503746",
+                    name: "Hot Wheels The Dark Knight Batmobile",
+                    pincode: "560064",
+                    urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-the-dark-knight-batmobile-die-cast-free-wheel-toy-car-black/24503746/product-detail" },
+                    checkIntervalMinutes: 5,
+                    notifyOnRestock: true
+                  },
+                  {
+                    id: "firstcry-mitsubishi-eclipse-24342826",
+                    name: "Hot Wheels 1995 Mitsubishi Eclipse",
+                    pincode: "560064",
+                    urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-1995-mitsubishi-eclipse-car-grey/24342826/product-detail" },
+                    checkIntervalMinutes: 5,
+                    notifyOnRestock: true
+                  },
+                  {
+                    id: "firstcry-datsun-sunny-coupe-24236112",
+                    name: "Hot Wheels Datsun Sunny Coupe 1972",
+                    pincode: "560064",
+                    urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-datsun-sunny-coupe-1972-toy-car-die-cast-model-with-realistic-design-orange/24236112/product-detail" },
+                    checkIntervalMinutes: 5,
+                    notifyOnRestock: true
+                  },
+                  {
+                    id: "firstcry-ferrari-sf90-stradale-23075648",
+                    name: "Hot Wheels Ferrari SF90 Stradale",
+                    pincode: "560064",
+                    urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-sf90-stradale-41-250-die-cast-toy-car-black/23075648/product-detail" },
+                    checkIntervalMinutes: 5,
+                    notifyOnRestock: true
+                  },
+                  {
+                    id: "firstcry-oracle-red-bull-f1-22592486",
+                    name: "Hot Wheels Premium Oracle Red Bull Racing Formula 1 Team",
+                    pincode: "560064",
+                    urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-premium-oracle-red-bull-racing-formula-1-team-die-cast-car-multicolor/22592486/product-detail" },
+                    checkIntervalMinutes: 5,
+                    notifyOnRestock: true
+                  }],
                 telegram: {
                   botToken,
                   chatId,
@@ -216,7 +256,7 @@ jobs:
           const fs = require('fs');
           const file = 'backend/storage/config.json';
           const config = JSON.parse(fs.readFileSync(file, 'utf8'));
-          const submitted = [{"id":"blinkit-1494358","name":"Hot Wheels (Blinkit 1494358)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1494358"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1494275","name":"Hot Wheels (Blinkit 1494275)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1494275"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1454828","name":"Hot Wheels (Blinkit 1454828)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1454828"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-773354","name":"Hot Wheels (Blinkit 773354)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/773354"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1454883","name":"Hot Wheels (Blinkit 1454883)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1454883"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1404184","name":"Hot Wheels (Blinkit 1404184)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1404184"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"blinkit-1441135","name":"Hot Wheels (Blinkit 1441135)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1441135"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"zepto-supra-x1631","name":"Hot Wheels Fast & Furious Toyota Supra X1631","pincode":"560064","urls":{"zepto":"https://www.zepto.com/pn/hot-wheels-fast-furious-toyota-supra-x1631-164-scale-die-cast-toy-car-with-elevated-deco-execution/pvid/09e71825-0fd9-4165-9c22-810bb44739c8?marketplaceType=SUPER_SAVER"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"zepto-supra-premium","name":"Hot Wheels Toyota Supra Premium Fast & Furious","pincode":"560064","urls":{"zepto":"https://www.zepto.com/pn/hot-wheels-toyota-supra-premium-fast-furious-164-scale-die-cast-car-for-collectors/pvid/1870ce56-d9b7-429d-8924-4f6f427f9e60?marketplaceType=SUPER_SAVER"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-ferrari-308-gts","name":"Hot Wheels Ferrari 308 GTS","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-33-250-red/25052440/product-detail"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-porsche-911-turbo-cabriolet","name":"Hot Wheels Porsche 911 Turbo Cabriolet","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-turbo-cabriolet-die-cast-car-silver-with-black/25045680/product-detail?ref=wishlink"},"checkIntervalMinutes":10,"notifyOnRestock":true},{"id":"firstcry-ford-gt40","name":"Hot Wheels Ford GT40","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black/25052763/product-detail"},"checkIntervalMinutes":10,"notifyOnRestock":true}];
+          const submitted = [{"id":"blinkit-1494358","name":"Hot Wheels (Blinkit 1494358)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1494358"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"blinkit-1494275","name":"Hot Wheels (Blinkit 1494275)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1494275"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"blinkit-1454828","name":"Hot Wheels (Blinkit 1454828)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1454828"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"blinkit-773354","name":"Hot Wheels (Blinkit 773354)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/773354"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"blinkit-1454883","name":"Hot Wheels (Blinkit 1454883)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1454883"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"blinkit-1404184","name":"Hot Wheels (Blinkit 1404184)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1404184"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"blinkit-1441135","name":"Hot Wheels (Blinkit 1441135)","pincode":"560064","urls":{"blinkit":"https://blinkit.com/prn/x/prid/1441135"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"zepto-supra-x1631","name":"Hot Wheels Fast & Furious Toyota Supra X1631","pincode":"560064","urls":{"zepto":"https://www.zepto.com/pn/hot-wheels-fast-furious-toyota-supra-x1631-164-scale-die-cast-toy-car-with-elevated-deco-execution/pvid/09e71825-0fd9-4165-9c22-810bb44739c8?marketplaceType=SUPER_SAVER"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"zepto-supra-premium","name":"Hot Wheels Toyota Supra Premium Fast & Furious","pincode":"560064","urls":{"zepto":"https://www.zepto.com/pn/hot-wheels-toyota-supra-premium-fast-furious-164-scale-die-cast-car-for-collectors/pvid/1870ce56-d9b7-429d-8924-4f6f427f9e60?marketplaceType=SUPER_SAVER"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"firstcry-ferrari-308-gts","name":"Hot Wheels Ferrari 308 GTS","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-33-250-red/25052440/product-detail"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"firstcry-porsche-911-turbo-cabriolet","name":"Hot Wheels Porsche 911 Turbo Cabriolet","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-turbo-cabriolet-die-cast-car-silver-with-black/25045680/product-detail?ref=wishlink"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"firstcry-ford-gt40","name":"Hot Wheels Ford GT40","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black/25052763/product-detail"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"firstcry-dark-knight-batmobile-24503746","name":"Hot Wheels The Dark Knight Batmobile","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-the-dark-knight-batmobile-die-cast-free-wheel-toy-car-black/24503746/product-detail"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"firstcry-mitsubishi-eclipse-24342826","name":"Hot Wheels 1995 Mitsubishi Eclipse","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-free-wheel-1995-mitsubishi-eclipse-car-grey/24342826/product-detail"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"firstcry-datsun-sunny-coupe-24236112","name":"Hot Wheels Datsun Sunny Coupe 1972","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-datsun-sunny-coupe-1972-toy-car-die-cast-model-with-realistic-design-orange/24236112/product-detail"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"firstcry-ferrari-sf90-stradale-23075648","name":"Hot Wheels Ferrari SF90 Stradale","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-sf90-stradale-41-250-die-cast-toy-car-black/23075648/product-detail"},"checkIntervalMinutes":5,"notifyOnRestock":true},{"id":"firstcry-oracle-red-bull-f1-22592486","name":"Hot Wheels Premium Oracle Red Bull Racing Formula 1 Team","pincode":"560064","urls":{"firstcry":"https://www.firstcry.com/hot-wheels/hot-wheels-premium-oracle-red-bull-racing-formula-1-team-die-cast-car-multicolor/22592486/product-detail"},"checkIntervalMinutes":5,"notifyOnRestock":true}];
           const byId = new Map((config.products || []).map(product => [product.id, product]));
           for (const product of submitted) byId.set(product.id, { ...byId.get(product.id), ...product });
           config.products = [...byId.values()];
