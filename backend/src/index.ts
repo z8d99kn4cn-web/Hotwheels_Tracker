@@ -59,9 +59,11 @@ async function main() {
 
     // Check for price threshold alerts (in_stock AND price <= targetPrice)
     if (product.targetPrice) {
-      const priceThresholdResults = results.filter(r => 
-        r.available && r.price !== undefined && r.price <= product.targetPrice!
-      );
+      const priceThresholdResults = results.filter(r => {
+        if (!r.available || r.price === undefined || r.price > product.targetPrice!) return false;
+        const previous = previousResults.find(p => p.platform === r.platform);
+        return !previous || !previous.available || previous.price === undefined || previous.price > product.targetPrice!;
+      });
       
       if (priceThresholdResults.length > 0) {
         anyPriceThresholdMet = true;
