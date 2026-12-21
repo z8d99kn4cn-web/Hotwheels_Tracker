@@ -63,64 +63,66 @@ jobs:
           npm run build
 
       - name: Send sample Zepto product notification
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' && inputs.test_ntfy
+        env:
+          PRODUCT_URL: https://www.zepto.com/pn/hot-wheels-premium-toy-car-164-scale-kousoku-team-transport-hauler-honda-civic-type-r/pvid/2d9561bc-9c23-4e19-9309-9d8b507025c5?marketplaceType=SUPER_SAVER
         run: |
-          set -e
-          if [ -z "$NTFY_TOPIC" ]; then
-            echo "::error::NTFY_TOPIC secret is missing"
-            exit 1
-          fi
-
-          PRODUCT_URL="https://www.zepto.com/pn/hot-wheels-premium-toy-car-164-scale-kousoku-team-transport-hauler-honda-civic-type-r/pvid/2d9561bc-9c23-4e19-9309-9d8b507025c5?marketplaceType=SUPER_SAVER"
-          IMAGE_URL=$(python3 - <<'PY'
-          from html.parser import HTMLParser
+          python3 <<'PY'
+          import json
+          import os
           import urllib.request
+          import urllib.error
 
-          class MetaParser(HTMLParser):
-              image = ""
-              def handle_starttag(self, tag, attrs):
-                  if tag.lower() == "meta":
-                      values = dict(attrs)
-                      if values.get("property", "").lower() == "og:image":
-                          self.image = values.get("content", "")
+          topic = os.environ.get("NTFY_TOPIC", "").strip()
+          if not topic:
+              raise SystemExit("NTFY_TOPIC secret is empty")
 
-          try:
-              req = urllib.request.Request(
-                  "https://www.zepto.com/pn/hot-wheels-premium-toy-car-164-scale-kousoku-team-transport-hauler-honda-civic-type-r/pvid/2d9561bc-9c23-4e19-9309-9d8b507025c5?marketplaceType=SUPER_SAVER",
-                  headers={"User-Agent": "Mozilla/5.0"}
-              )
-              html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
-              parser = MetaParser()
-              parser.feed(html)
-              print(parser.image)
-          except Exception as exc:
-              print("")
-          PY
+          # Accept either a bare topic name or a full ntfy.sh topic URL.
+          for prefix in ("https://ntfy.sh/", "http://ntfy.sh/"):
+              if topic.startswith(prefix):
+                  topic = topic[len(prefix):]
+                  break
+          topic = topic.strip("/")
+          if not topic or "/" in topic or " " in topic:
+              raise SystemExit("NTFY_TOPIC must be a topic name, not a malformed URL")
+
+          url = "https://ntfy.sh/" + topic
+          body = (
+              "TEST NOTIFICATION — Hot Wheels Kousoku Team Transport Hauler "
+              "Honda Civic Type R. Delivery test only; stock is not confirmed."
+          ).encode("utf-8")
+          request = urllib.request.Request(
+              url,
+              data=body,
+              method="POST",
+              headers={
+                  "Title": "ZEPTO HOT WHEELS ALERT (TEST)",
+                  "Priority": "urgent",
+                  "Tags": "hot_wheels,white_check_mark",
+                  "Click": os.environ["PRODUCT_URL"],
+                  "Content-Type": "text/plain; charset=utf-8",
+                  "User-Agent": "HotWheels-Tracker-GitHub-Actions"
+              }
           )
-
-          echo "Sending a test notification using the supplied Zepto product URL."
-          if [ -n "$IMAGE_URL" ]; then
-            echo "Zepto product image found; attaching it."
-            curl -fsS -o ntfy-response.json -w "ntfy HTTP status: %{http_code}\\n" \\
-              -H "Title: ZEPTO HOT WHEELS ALERT (TEST)" \\
-              -H "Priority: urgent" \\
-              -H "Tags: hot_wheels,white_check_mark" \\
-              -H "Click: $PRODUCT_URL" \\
-              -H "Attach: $IMAGE_URL" \\
-              -d "TEST NOTIFICATION — Hot Wheels Kousoku Team Transport Hauler Honda Civic Type R. Delivery test only; stock is not confirmed." \\
-              "https://ntfy.sh/$NTFY_TOPIC"
-          else
-            echo "No product image found; sending text-only test."
-            curl -fsS -o ntfy-response.json -w "ntfy HTTP status: %{http_code}\\n" \\
-              -H "Title: ZEPTO HOT WHEELS ALERT (TEST)" \\
-              -H "Priority: urgent" \\
-              -H "Tags: hot_wheels,white_check_mark" \\
-              -H "Click: $PRODUCT_URL" \\
-              -d "TEST NOTIFICATION — Hot Wheels Kousoku Team Transport Hauler Honda Civic Type R. Delivery test only; stock is not confirmed." \\
-              "https://ntfy.sh/$NTFY_TOPIC"
-          fi
-          echo "ntfy response:"
-          cat ntfy-response.json
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  result = json.loads(response.read().decode("utf-8"))
+                  print("ntfy HTTP status:", response.status)
+                  print("ntfy accepted message:", json.dumps({
+                      "id": result.get("id"),
+                      "time": result.get("time"),
+                      "event": result.get("event"),
+                      "topic": result.get("topic")
+                  }))
+                  if response.status < 200 or response.status >= 300:
+                      raise SystemExit("ntfy did not accept the notification")
+          except urllib.error.HTTPError as error:
+              print("ntfy HTTP error:", error.code, error.read().decode("utf-8", "replace"))
+              raise
+          except Exception as error:
+              print("ntfy request failed:", repr(error))
+              raise
+          PY
       - name: Create storage directory
         run: mkdir -p backend/storage
 
