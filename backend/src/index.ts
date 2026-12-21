@@ -37,6 +37,27 @@ async function main() {
     const results = await checkAllPlatforms(product);
     allResults.push({ product, results });
 
+    // Manual-only diagnostic: verify stock detection and ntfy delivery without
+    // fabricating a restock transition or changing normal notification behavior.
+    if (process.env.TEST_NTFY_ENABLED === 'true' && product.id === process.env.TEST_NTFY_PRODUCT_ID) {
+      const testAvailable = results.filter(r => r.available);
+      if (testAvailable.length > 0) {
+        for (const available of testAvailable) {
+          const details = [
+            `Product: ${available.productName || product.name}`,
+            `Store: ${available.platform.toUpperCase()}`,
+            `Price: ${available.price !== undefined ? `₹${available.price.toLocaleString('en-IN')}` : 'Not detected'}`,
+            `Pincode: ${product.pincode}`,
+            'This is a TEST notification, not a restock alert.'
+          ].join('\\n');
+          await sendNtfyMessage('🧪 Hot Wheels tracker test', details, product.urls[available.platform], available.imageUrl);
+        }
+        console.log('🧪 Test notification attempted for in-stock test product');
+      } else {
+        console.log('🧪 Test mode: product was not detected in stock; no test notification sent');
+      }
+    }
+
     const previousResults = getPreviousResults(statusStore, product.id);
     
     // Check for restocks (out_of_stock -> in_stock)
