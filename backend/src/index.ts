@@ -3,6 +3,7 @@ import { checkAllPlatforms } from './platforms';
 import { sendTelegramMessage, formatStockAlert, formatStatusChangeAlert, formatPeriodicSummary, formatPriceThresholdAlert } from './notifiers/telegram';
 import { loadStatus, saveStatus, updateStatus, getPreviousResults } from './storage/status';
 import { StockResult } from './platforms/base';
+import { sendNtfyMessage, formatNtfyRestock, getHotWheelsHighlight } from './notifiers/ntfy';
 
 async function main() {
   console.log('🚀 Starting Hot Wheels stock check...');
@@ -36,6 +37,27 @@ async function main() {
     const results = await checkAllPlatforms(product);
     allResults.push({ product, results });
 
+    // Manual-only diagnostic: verify stock detection and ntfy delivery without
+    // fabricating a restock transition or changing normal notification behavior.
+    if (process.env.TEST_NTFY_ENABLED === 'true' && product.id === process.env.TEST_NTFY_PRODUCT_ID) {
+      const testAvailable = results.filter(r => r.available);
+      if (testAvailable.length > 0) {
+        for (const available of testAvailable) {
+          const details = [
+            `Product: ${available.productName || product.name}`,
+            `Store: ${available.platform.toUpperCase()}`,
+            `Price: ${available.price !== undefined ? `₹${available.price.toLocaleString('en-IN')}` : 'Not detected'}`,
+            `Pincode: ${product.pincode}`,
+            'This is a TEST notification, not a restock alert.'
+          ].join('\n');
+          await sendNtfyMessage('🧪 Hot Wheels tracker test', details, product.urls[available.platform], available.imageUrl);
+        }
+        console.log('🧪 Test notification attempted for in-stock test product');
+      } else {
+        console.log('🧪 Test mode: product was not detected in stock; no test notification sent');
+      }
+    }
+
     const previousResults = getPreviousResults(statusStore, product.id);
     
     // Check for restocks (out_of_stock -> in_stock)
@@ -43,6 +65,26 @@ async function main() {
     if (restockAlert) {
       console.log(`   🚨 RESTOCK DETECTED!`);
       anyRestocked = true;
+      if (product.notifyOnRestock) {
+        for (const available of results.filter(r => r.available)) {
+          const message = formatNtfyRestock([available], available.productName || product.name, product.pincode);
+          await sendNtfyMessage(
+            '🔥 Hot Wheels restock!',
+            message,
+            product.urls[available.platform],
+            available.imageUrl
+          );
+          const highlight = getHotWheelsHighlight(available.productName || product.name);
+          if (highlight) {
+            await sendNtfyMessage(
+              `⭐ HOT WHEELS COLLECTOR ALERT: ${highlight}!`,
+              `🔥 HIGH-INTEREST FIND: ${available.productName || product.name}\\n\\nStore: ${available.platform.toUpperCase()}\\nPrice: ${available.price !== undefined ? `₹${available.price.toLocaleString('en-IN')}` : 'Price unavailable'}\\nPincode: ${product.pincode}\\n\\nThis is one of your highlighted collector categories.`,
+              product.urls[available.platform],
+              available.imageUrl
+            );
+          }
+        }
+      }
       if (config.telegram.enabled && product.notifyOnRestock) {
         await sendTelegramMessage({
           chat_id: config.telegram.chatId,
@@ -55,15 +97,26 @@ async function main() {
 
     // Check for price threshold alerts (in_stock AND price <= targetPrice)
     if (product.targetPrice) {
-      const priceThresholdResults = results.filter(r => 
-        r.available && r.price !== undefined && r.price <= product.targetPrice!
-      );
+      const priceThresholdResults = results.filter(r => {
+        if (!r.available || r.price === undefined || r.price > product.targetPrice!) return false;
+        const previous = previousResults.find(p => p.platform === r.platform);
+        return !previous || !previous.available || previous.price === undefined || previous.price > product.targetPrice!;
+      });
       
       if (priceThresholdResults.length > 0) {
         anyPriceThresholdMet = true;
         console.log(`   🎯 PRICE THRESHOLD MET on ${priceThresholdResults.length} platform(s)!`);
         
         const priceAlert = formatPriceThresholdAlert(priceThresholdResults, product.name, product.targetPrice);
+        for (const available of priceThresholdResults) {
+          const message = formatNtfyRestock([available], available.productName || product.name, product.pincode);
+          await sendNtfyMessage(
+            '💸 Hot Wheels price alert!',
+            message,
+            product.urls[available.platform],
+            available.imageUrl
+          );
+        }
         if (config.telegram.enabled) {
           await sendTelegramMessage({
             chat_id: config.telegram.chatId,

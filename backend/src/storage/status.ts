@@ -2,7 +2,8 @@ import * as fs from 'fs';
 import * as path from 'path';
 import { StockResult } from '../platforms/base';
 
-const STATUS_FILE = path.join(__dirname, 'status.json');
+// The workflow runs the checker from backend/, so keep state in backend/storage/.
+const STATUS_FILE = path.join(process.cwd(), 'storage', 'status.json');
 
 export interface StatusRecord {
   productId: string;
@@ -31,6 +32,7 @@ export function loadStatus(): StatusStore {
 
 export function saveStatus(store: StatusStore): void {
   try {
+    fs.mkdirSync(path.dirname(STATUS_FILE), { recursive: true });
     fs.writeFileSync(STATUS_FILE, JSON.stringify(store, null, 2));
   } catch (error) {
     console.error('Failed to save status:', error);
