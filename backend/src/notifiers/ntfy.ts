@@ -19,7 +19,6 @@ export async function sendNtfyMessage(title: string, message: string, clickUrl?:
       },
       body: message,
     });
-
     if (!response.ok) {
       console.error('ntfy error:', response.status, response.statusText);
       return false;
@@ -32,9 +31,9 @@ export async function sendNtfyMessage(title: string, message: string, clickUrl?:
   }
 }
 
-export function formatNtfyRestock(results: StockResult[], productName: string): string {
+export function formatNtfyRestock(results: StockResult[], productName: string, pincode: string): string {
   const lines = results.filter(r => r.available).map(r =>
-    `${r.platform.toUpperCase()}${r.price !== undefined ? ` — ₹${r.price.toLocaleString('en-IN')}` : ''}${r.url ? ` — ${r.url}` : ''}`
+    `${r.platform.toUpperCase()}${r.price !== undefined ? ` — ₹${r.price.toLocaleString('en-IN')}` : ''}`
   );
-  return `${productName} is back in stock!\\n\\n${lines.join('\\n')}\\n\\nPincode: 560064`;
+  return `${productName} is back in stock!\\n\\n${lines.join('\\n')}\\n\\nPincode: ${pincode}`;
 }
