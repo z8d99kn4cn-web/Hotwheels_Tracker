@@ -131,18 +131,12 @@ const DEFAULT_CONFIG: Config = {
       notifyOnRestock: true,
     },
     {
-      id: 'hw-fast-furious-orange',
-      name: 'Hot Wheels Premium Fast & Furious Die-Cast Toy Car (Orange)',
-      pincode: '110001', // CHANGE THIS TO YOUR PINCODE
-      urls: {
-        blinkit: '', // ADD BLINKIT PRODUCT URL HERE
-        zepto: '',   // ADD ZEPTO PRODUCT URL HERE
-        firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-premium-fast-and-furious-die-cast-toy-car-for-adult-collectors-orange/21161951/product-detail',
-        amazon: '',  // ADD AMAZON PRODUCT URL HERE
-      },
+      id: 'firstcry-batmobile-test',
+      name: 'Hot Wheels Batmobile Batman Series (Test)',
+      pincode: '560064',
+      urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-batmobile-batman-series-die-cast-model-purple/25045654/product-detail' },
       checkIntervalMinutes: 10,
       notifyOnRestock: true,
-      targetPrice: 199,  // Alert only when price <= ₹199
     },
   ],
   telegram: {
