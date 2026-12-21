@@ -1,6 +1,9 @@
 name: Check Hot Wheels Stock
 
 on:
+  push:
+    branches:
+      - feature/iphone-ntfy-alerts
   schedule:
     # Run every 10 minutes (adjust as needed)
     - cron: '*/10 * * * *'
