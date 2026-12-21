@@ -63,7 +63,7 @@ jobs:
           npm run build
 
       - name: Send sample Batmobile restock alert with image
-        if: github.event_name == 'workflow_dispatch' && inputs.test_ntfy
+        if: github.event_name == 'workflow_dispatch'
         run: |
           set -e
           if [ -z "$NTFY_TOPIC" ]; then
