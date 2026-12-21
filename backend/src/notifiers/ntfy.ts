@@ -35,5 +35,5 @@ export function formatNtfyRestock(results: StockResult[], productName: string, p
   const lines = results.filter(r => r.available).map(r =>
     `${r.platform.toUpperCase()}${r.price !== undefined ? ` — ₹${r.price.toLocaleString('en-IN')}` : ''}`
   );
-  return `${productName} is back in stock!\\n\\n${lines.join('\\n')}\\n\\nPincode: ${pincode}`;
+  return `${productName} is back in stock!\n\n${lines.join('\n')}\n\nPincode: ${pincode}`;
 }
