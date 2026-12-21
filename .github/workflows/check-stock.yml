@@ -31,7 +31,7 @@ jobs:
       # iPhone push notifications via ntfy (set NTFY_TOPIC in GitHub Secrets)
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       HOTWHEELS_PINCODE: '560064'
-      TEST_NTFY_ENABLED: ${{ inputs.test_ntfy || false }}
+      TEST_NTFY_ENABLED: ${{ github.event_name == 'workflow_dispatch' && inputs.test_ntfy }}
       TEST_NTFY_PRODUCT_ID: 'firstcry-batmobile-test'
 
       # Optional Telegram notifications
