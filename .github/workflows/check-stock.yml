@@ -10,7 +10,7 @@ on:
       - feature/iphone-ntfy-alerts
   schedule:
     # Run every 10 minutes (adjust as needed)
-    - cron: '*/10 * * * *'
+    - cron: '*/5 * * * *'
 
 jobs:
   check-stock:
