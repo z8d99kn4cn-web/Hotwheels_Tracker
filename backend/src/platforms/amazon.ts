@@ -30,6 +30,13 @@ export async function checkAmazon(product: ProductConfig): Promise<StockResult> 
     const response = await fetchWithRetry(url, { headers });
     const html = await response.text();
     const $ = cheerio.load(html);
+    const rawImage = $('meta[property="og:image"]').attr('content')
+      || $('meta[name="twitter:image"]').attr('content')
+      || $('img[itemprop="image"]').attr('src')
+      || $('img[itemprop="image"]').attr('data-src');
+    if (rawImage) {
+      try { result.imageUrl = new URL(rawImage, url).toString(); } catch { /* ignore invalid image URL */ }
+    }
 
     // Check for CAPTCHA/block
     if (html.includes('captcha') || html.includes('CAPTCHA') || 
