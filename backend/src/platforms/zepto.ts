@@ -29,6 +29,13 @@ export async function checkZepto(product: ProductConfig): Promise<StockResult> {
     const response = await fetchWithRetry(url, { headers });
     const html = await response.text();
     const $ = cheerio.load(html);
+    const rawImage = $('meta[property="og:image"]').attr('content')
+      || $('meta[name="twitter:image"]').attr('content')
+      || $('img[itemprop="image"]').attr('src')
+      || $('img[itemprop="image"]').attr('data-src');
+    if (rawImage) {
+      try { result.imageUrl = new URL(rawImage, url).toString(); } catch { /* ignore invalid image URL */ }
+    }
 
     // Zepto stock indicators
     const outOfStockSelectors = [
@@ -137,6 +144,12 @@ export async function checkZepto(product: ProductConfig): Promise<StockResult> {
 
       for (const data of jsonLd) {
         if (data && data['@type'] === 'Product') {
+          if (data.image && !result.imageUrl) {
+            const image = Array.isArray(data.image) ? data.image[0] : data.image;
+            if (typeof image === 'string') {
+              try { result.imageUrl = new URL(image, url).toString(); } catch { /* ignore */ }
+            }
+          }
           if (data.offers && data.offers.availability) {
             const availability = data.offers.availability.toLowerCase();
             if (availability.includes('instock')) {
