@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       test_ntfy:
-        description: 'Send a one-time ntfy test for the Batmobile if detected in stock'
+        description: 'Send a test notification to your iPhone (works even when no products are in stock)'
         required: false
         type: boolean
         default: false
