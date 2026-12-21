@@ -173,17 +173,7 @@ jobs:
                     urls: { firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black/25052763/product-detail" },
                     checkIntervalMinutes: 10,
                     notifyOnRestock: true
-                  },
-                {
-                  id: "firstcry-batmobile-test",
-                  name: "Hot Wheels Batmobile Batman Series (Test)",
-                  pincode: "560064",
-                  urls: {
-                    firstcry: "https://www.firstcry.com/hot-wheels/hot-wheels-batmobile-batman-series-die-cast-model-purple/25045654/product-detail"
-                  },
-                  checkIntervalMinutes: 10,
-                  notifyOnRestock: true
-                }],
+                  },],
                 telegram: {
                   botToken,
                   chatId,
