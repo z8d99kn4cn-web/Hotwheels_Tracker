@@ -165,10 +165,10 @@ async function main() {
 
   console.log('\n✅ Stock check complete!');
   
-  // Exit with code 1 if restocked or price threshold met (useful for CI/CD notifications)
+  // A detected restock or price alert is a successful stock-check run.
+  // Notifications are sent directly through ntfy/Telegram; do not mark the CI job failed.
   if (anyRestocked || anyPriceThresholdMet) {
-    console.log('🎉 ALERT TRIGGERED - Exiting with code 1 for notification');
-    process.exit(1);
+    console.log('🎉 ALERT TRIGGERED - notifications processed');
   }
   
   process.exit(0);
