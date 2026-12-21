@@ -49,7 +49,7 @@ async function main() {
             `Price: ${available.price !== undefined ? `₹${available.price.toLocaleString('en-IN')}` : 'Not detected'}`,
             `Pincode: ${product.pincode}`,
             'This is a TEST notification, not a restock alert.'
-          ].join('\\n');
+          ].join('\n');
           await sendNtfyMessage('🧪 Hot Wheels tracker test', details, product.urls[available.platform], available.imageUrl);
         }
         console.log('🧪 Test notification attempted for in-stock test product');
