@@ -46,3 +46,25 @@ export function formatNtfyRestock(results: StockResult[], productName: string, p
   );
   return `${productName} is back in stock!\n\n${lines.join('\n')}\n\nPincode: ${pincode}`;
 }
+
+
+/** Returns a collector-interest label for especially sought-after Hot Wheels releases. */
+export function getHotWheelsHighlight(productName: string): string | undefined {
+  const name = productName.toLowerCase();
+  const matches: [RegExp, string][] = [
+    [/skyline|gt-r|gtr/, 'SKYLINE / GT-R'],
+    [/supra/, 'TOYOTA SUPRA'],
+    [/porsche/, 'PORSCHE'],
+    [/lamborghini|lambo/, 'LAMBORGHINI'],
+    [/chase|super\s*treasure\s*hunt|\bsth\b|treasure\s*hunt/, 'CHASE / TREASURE HUNT'],
+    [/premium|car culture|boulevard|2.?pack|team transport/, 'PREMIUM'],
+    [/ferrari/, 'FERRARI'],
+    [/mclaren/, 'MCLAREN'],
+    [/mercedes.?benz|amg/, 'MERCEDES-AMG'],
+    [/nissan|silvia|240sx|180sx/, 'NISSAN'],
+    [/honda|civic|acura/, 'HONDA / ACURA'],
+    [/koenigsegg|bugatti|pagani/, 'HYPERCAR'],
+  ];
+  const match = matches.find(([pattern]) => pattern.test(name));
+  return match?.[1];
+}
