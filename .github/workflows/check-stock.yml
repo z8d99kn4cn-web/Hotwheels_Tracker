@@ -70,9 +70,14 @@ jobs:
         run: |
           echo "Fetching config from Upstash Redis..."
 
-          RESPONSE=$(curl -s \
-            -H "Authorization: Bearer $KV_REST_API_TOKEN" \
-            "$KV_REST_API_URL/get/hotwheels:tracker:config")
+          if [ -z "$KV_REST_API_URL" ] || [ -z "$KV_REST_API_TOKEN" ]; then
+            echo "Upstash credentials are not configured; using the built-in watchlist."
+            RESPONSE=""
+          else
+            RESPONSE=$(curl -fsS \
+              -H "Authorization: Bearer $KV_REST_API_TOKEN" \
+              "$KV_REST_API_URL/get/hotwheels:tracker:config" || true)
+          fi
 
 
           create_fallback_config() {
