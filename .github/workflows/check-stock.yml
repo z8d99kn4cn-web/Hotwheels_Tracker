@@ -62,7 +62,7 @@ jobs:
           cd backend
           npm run build
 
-      - name: Send sample Batmobile restock alert with image
+      - name: Send sample Zepto product notification
         if: github.event_name == 'workflow_dispatch'
         run: |
           set -e
@@ -71,11 +71,11 @@ jobs:
             exit 1
           fi
 
-          PRODUCT_URL="https://www.firstcry.com/hot-wheels/hot-wheels-batmobile-batman-series-die-cast-model-purple/25045654/product-detail"
+          PRODUCT_URL="https://www.zepto.com/pn/hot-wheels-premium-toy-car-164-scale-kousoku-team-transport-hauler-honda-civic-type-r/pvid/2d9561bc-9c23-4e19-9309-9d8b507025c5?marketplaceType=SUPER_SAVER"
           IMAGE_URL=$(python3 - <<'PY'
           import re
           import urllib.request
-          url = "https://www.firstcry.com/hot-wheels/hot-wheels-batmobile-batman-series-die-cast-model-purple/25045654/product-detail"
+          url = "https://www.zepto.com/pn/hot-wheels-premium-toy-car-164-scale-kousoku-team-transport-hauler-honda-civic-type-r/pvid/2d9561bc-9c23-4e19-9309-9d8b507025c5?marketplaceType=SUPER_SAVER"
           try:
               req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
               html = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
@@ -83,33 +83,34 @@ jobs:
               if not match:
                   match = re.search(r'<meta[^>]+content=["\\']([^"\\']+)["\\'][^>]+property=["\\']og:image["\\']', html, re.I)
               print(match.group(1) if match else "")
-          except Exception as exc:
+          except Exception:
               print("")
           PY
           )
 
+          echo "Sending a test notification using the supplied Zepto product URL."
           if [ -n "$IMAGE_URL" ]; then
-            echo "Found Batmobile product image; sending rich test alert."
-            curl -fsS \
-              -H "Title: 🔥 BATMOBILE IN STOCK! (TEST)" \
-              -H "Priority: urgent" \
-              -H "Tags: hot_wheels,rotating_light" \
-              -H "Click: $PRODUCT_URL" \
-              -H "Attach: $IMAGE_URL" \
-              -d "🦇 Hot Wheels Batmobile Batman Series\n\nStore: FIRSTCRY\nPrice: TEST PRICE\nPincode: 560064\n\nTEST ALERT ONLY — this does not mean the product is actually in stock." \
+            echo "Zepto product image found; attaching it to the test notification."
+            curl -fsS -o ntfy-response.json -w "ntfy HTTP status: %{http_code}\\n" \\
+              -H "Title: 🔔 ZEPTO HOT WHEELS ALERT (TEST)" \\
+              -H "Priority: urgent" \\
+              -H "Tags: hot_wheels,white_check_mark" \\
+              -H "Click: $PRODUCT_URL" \\
+              -H "Attach: $IMAGE_URL" \\
+              -d "TEST NOTIFICATION — Hot Wheels Kousoku Team Transport Hauler Honda Civic Type R. This is only a delivery test; stock is not confirmed." \\
               "https://ntfy.sh/$NTFY_TOPIC"
           else
-            echo "Product image URL was not found; sending the same sample alert without an image."
-            curl -fsS \
-              -H "Title: 🔥 BATMOBILE IN STOCK! (TEST)" \
-              -H "Priority: urgent" \
-              -H "Tags: hot_wheels,rotating_light" \
-              -H "Click: $PRODUCT_URL" \
-              -d "🦇 Hot Wheels Batmobile Batman Series\n\nStore: FIRSTCRY\nPrice: TEST PRICE\nPincode: 560064\n\nTEST ALERT ONLY — this does not mean the product is actually in stock." \
+            echo "Zepto image could not be fetched; sending test notification without an image."
+            curl -fsS -o ntfy-response.json -w "ntfy HTTP status: %{http_code}\\n" \\
+              -H "Title: 🔔 ZEPTO HOT WHEELS ALERT (TEST)" \\
+              -H "Priority: urgent" \\
+              -H "Tags: hot_wheels,white_check_mark" \\
+              -H "Click: $PRODUCT_URL" \\
+              -d "TEST NOTIFICATION — Hot Wheels Kousoku Team Transport Hauler Honda Civic Type R. This is only a delivery test; stock is not confirmed." \\
               "https://ntfy.sh/$NTFY_TOPIC"
           fi
-          echo "Sample Batmobile restock alert sent to ntfy."
-
+          echo "ntfy response:"
+          cat ntfy-response.json
       - name: Create storage directory
         run: mkdir -p backend/storage
 
