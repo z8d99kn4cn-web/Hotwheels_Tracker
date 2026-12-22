@@ -1,6 +1,6 @@
 {
   "initializedAt": "2026-12-21T23:58:21.781Z",
-  "checkedAt": "2026-12-22T13:39:05.299Z",
+  "checkedAt": "2026-12-22T14:29:40.912Z",
   "products": {
     "23074617": {
       "id": "23074617",
@@ -19,6 +19,12 @@
       "title": "Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW -J-Importss Series #199/250 -Black",
       "url": "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail",
       "availability": "unknown"
+    },
+    "25045656": {
+      "id": "25045656",
+      "title": "3 Years+ , Smooth Rolling Wheels: Designed for easy push-and-play racing",
+      "url": "https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-gt3-rs-die-cast-model-cyan/25045656/product-detail",
+      "availability": "in"
     }
   }
 }
