@@ -16,7 +16,22 @@ async function main() {
   let anyPriceThresholdMet = false;
   const allResults: { product: typeof config.products[0]; results: StockResult[] }[] = [];
 
-  for (const product of config.products) {
+  // Prioritise Skyline listings, then process a small batch concurrently.
+  // This reduces total run time without hammering retailer sites with unbounded traffic.
+  const prioritizedProducts = [...config.products].sort((a, b) => {
+    const aPriority = /skyline/i.test(`${a.id} ${a.name}`) ? 0 : 1;
+    const bPriority = /skyline/i.test(`${b.id} ${b.name}`) ? 0 : 1;
+    return aPriority - bPriority;
+  });
+  const concurrency = 4;
+  let nextProductIndex = 0;
+  const workers = Array.from(
+    { length: Math.min(concurrency, prioritizedProducts.length) },
+    async () => {
+      while (true) {
+        const productIndex = nextProductIndex++;
+        if (productIndex >= prioritizedProducts.length) return;
+        const product = prioritizedProducts[productIndex];
     console.log(`\n🔍 Checking: ${product.name}`);
     console.log(`   Pincode: ${product.pincode}`);
     if (product.targetPrice) {
@@ -143,7 +158,10 @@ async function main() {
     // Update status store
     const updatedStore = updateStatus(statusStore, product.id, product.name, results);
     Object.assign(statusStore, updatedStore);
-  }
+      }
+    }
+  );
+  await Promise.all(workers);
 
   // Save updated status
   saveStatus(statusStore);
