@@ -86,16 +86,14 @@ async function main() {
           await sendNtfyMessage(
             '🔥 Hot Wheels restock!',
             message,
-            product.urls[available.platform],
-            available.imageUrl
+            product.urls[available.platform]
           );
           const highlight = getHotWheelsHighlight(available.productName || product.name);
           if (highlight) {
             await sendNtfyMessage(
               `⭐ HOT WHEELS COLLECTOR ALERT: ${highlight}!`,
-              `🔥 HIGH-INTEREST FIND: ${available.productName || product.name}\\n\\nStore: ${available.platform.toUpperCase()}\\nPrice: ${available.price !== undefined ? `₹${available.price.toLocaleString('en-IN')}` : 'Price unavailable'}\\nPincode: ${product.pincode}\\n\\nThis is one of your highlighted collector categories.`,
-              product.urls[available.platform],
-              available.imageUrl
+              formatNtfyRestock([available], available.productName || product.name, product.pincode),
+              product.urls[available.platform]
             );
           }
         }
