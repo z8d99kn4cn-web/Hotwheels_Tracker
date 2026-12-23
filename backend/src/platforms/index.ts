@@ -2,10 +2,11 @@ import { checkBlinkit, checkBlinkitAPI } from './blinkit';
 import { checkZepto, checkZeptoAPI } from './zepto';
 import { checkFirstCry, checkFirstCryAPI } from './firstcry';
 import { checkAmazon, checkAmazonAPI } from './amazon';
+import { checkFlipkart } from './flipkart';
 import { StockResult } from './base';
 import { ProductConfig } from '../config';
 
-export type PlatformName = 'blinkit' | 'zepto' | 'firstcry' | 'amazon';
+export type PlatformName = 'blinkit' | 'zepto' | 'firstcry' | 'amazon' | 'flipkart';
 
 export interface PlatformModule {
   check: (product: ProductConfig) => Promise<StockResult>;
@@ -17,6 +18,7 @@ export const platforms: Record<PlatformName, PlatformModule> = {
   zepto: { check: checkZepto, checkAPI: checkZeptoAPI },
   firstcry: { check: checkFirstCry, checkAPI: checkFirstCryAPI },
   amazon: { check: checkAmazon, checkAPI: checkAmazonAPI },
+  flipkart: { check: checkFlipkart },
 };
 
 export async function checkPlatform(platform: PlatformName, product: ProductConfig): Promise<StockResult> {
@@ -50,7 +52,7 @@ export async function checkPlatform(platform: PlatformName, product: ProductConf
 }
 
 export async function checkAllPlatforms(product: ProductConfig): Promise<StockResult[]> {
-  const platformNames: PlatformName[] = ['blinkit', 'zepto', 'firstcry', 'amazon'];
+  const platformNames: PlatformName[] = ['blinkit', 'zepto', 'firstcry', 'amazon', 'flipkart'];
   const results: StockResult[] = [];
 
   for (const platform of platformNames) {
