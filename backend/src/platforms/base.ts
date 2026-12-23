@@ -1,5 +1,5 @@
 export interface StockResult {
-  platform: 'blinkit' | 'zepto' | 'firstcry' | 'amazon';
+  platform: 'blinkit' | 'zepto' | 'firstcry' | 'amazon' | 'flipkart';
   productId: string;
   productName: string;
   available: boolean;
