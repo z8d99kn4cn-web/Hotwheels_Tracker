@@ -22,7 +22,7 @@ export async function checkFlipkart(product: ProductConfig): Promise<StockResult
     });
     const html = await response.text();
     const $ = cheerio.load(html);
-    const pageText = $('body').text().replace(/\\s+/g, ' ').trim();
+    const pageText = $('body').text().replace(/\s+/g, ' ').trim();
 
     if (!response.ok || /captcha|robot or human|verify you are human|access denied/i.test(pageText.slice(0, 2500))) {
       result.error = 'Flipkart blocked the request or returned a verification page';
@@ -34,14 +34,14 @@ export async function checkFlipkart(product: ProductConfig): Promise<StockResult
       || $('meta[name="twitter:title"]').attr('content')
       || $('span.B_NuCI').first().text()
       || $('h1').first().text();
-    if (title && !/flipkart\\.com/i.test(title)) productName = title.trim();
+    if (title && !/flipkart\.com/i.test(title)) productName = title.trim();
 
     let price: number | undefined;
     const priceText = $('meta[property="product:price:amount"]').attr('content')
       || $('meta[property="og:price:amount"]').attr('content')
       || $('[class*="Nx9bqj"], [class*="_30jeq3"], [class*="CEmiEU"]').first().text()
       || '';
-    const priceMatch = String(priceText).replace(/,/g, '').match(/(?:₹|Rs\\.?\\s*)?([\\d]+(?:\\.\\d{1,2})?)/i);
+    const priceMatch = String(priceText).replace(/,/g, '').match(/(?:₹|Rs\.?\s*)?([\d]+(?:\.\d{1,2})?)/i);
     if (priceMatch) price = Number(priceMatch[1]);
 
     let stock: 'in_stock' | 'out_of_stock' | 'unknown' = 'unknown';
