@@ -126,8 +126,7 @@ async function main() {
           await sendNtfyMessage(
             '💸 Hot Wheels price alert!',
             message,
-            product.urls[available.platform],
-            available.imageUrl
+            product.urls[available.platform]
           );
         }
         if (config.telegram.enabled) {
