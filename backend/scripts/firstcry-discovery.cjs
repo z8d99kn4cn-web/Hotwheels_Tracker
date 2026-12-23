@@ -106,11 +106,11 @@ async function main() {
     const previous = oldState.products?.[product.id];
     if (!previous) {
       await notify('New Hot Wheels listing on FirstCry', product.url,
-        \`Product: \${product.title}\nPrice: \${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: \${product.availability === 'in' ? 'IN STOCK' : product.availability === 'out' ? 'OUT OF STOCK' : 'UNKNOWN'}\`);
+        `Product: \${product.title}\nPrice: \${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: \${product.availability === 'in' ? 'IN STOCK' : product.availability === 'out' ? 'OUT OF STOCK' : 'UNKNOWN'}`);
       alerts++;
     } else if (previous.availability !== 'in' && product.availability === 'in') {
       await notify('Hot Wheels restock on FirstCry', product.url,
-        \`Product: \${product.title}\nPrice: \${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: IN STOCK\`);
+        `Product: \${product.title}\nPrice: \${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: IN STOCK`);
       alerts++;
     }
   }
