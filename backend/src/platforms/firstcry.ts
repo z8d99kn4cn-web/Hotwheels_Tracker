@@ -63,7 +63,7 @@ export async function checkFirstCry(product: ProductConfig): Promise<StockResult
     let productName = product.name;
     for (const selector of ['h1.product-name', '.product-title h1', 'h1[itemprop="name"]', 'h1']) {
       const value = $(selector).first().text().trim();
-      if (value) { productName = value; break; }
+      if (value && !/3\s*years\+|ideal gift|perfect gift|kids,? car enthusiasts/i.test(value)) { productName = value; break; }
     }
 
     const rawImage = $('meta[property="og:image"]').attr('content')
