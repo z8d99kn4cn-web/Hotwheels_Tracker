@@ -65,7 +65,7 @@ async function main() {
             `Pincode: ${product.pincode}`,
             'This is a TEST notification, not a restock alert.'
           ].join('\n');
-          await sendNtfyMessage('🧪 Hot Wheels tracker test', details, product.urls[available.platform], available.imageUrl);
+          await sendNtfyMessage('🧪 Hot Wheels tracker test', details, product.urls[available.platform]);
         }
         console.log('🧪 Test notification attempted for in-stock test product');
       } else {
