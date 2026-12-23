@@ -51,15 +51,37 @@ async function fetchProducts(source) {
       }
     }
     if (!cardText) return;
-    const title = normalize(link.attr('title') || link.text() || cardText).slice(0, 180);
     const absoluteUrl = new URL(href, 'https://www.firstcry.com').href;
     const id = absoluteUrl.match(/\/(\d+)\/product-detail/i)?.[1] || absoluteUrl;
+
+    // Avoid using the entire card's marketing copy as the product name.
+    const titleCandidates = [
+      link.attr('title'),
+      link.attr('aria-label'),
+      link.find('img').first().attr('alt'),
+      ...card.find('h1,h2,h3,h4,[class*="product-name"],[class*="product-title"],[class*="title"]').map((_, el) => normalize($(el).text())).get()
+    ].map(normalize).filter(Boolean);
+    let title = titleCandidates.find(value =>
+      /hot\s*wheels/i.test(value) && !/ideal gift|perfect gift|3\s*years\+/i.test(value)
+    );
+    if (!title) {
+      const slug = new URL(absoluteUrl).pathname.split('/').filter(Boolean).find(part => /hot-wheels/i.test(part)) || '';
+      title = slug.replace(/^hot-wheels-?/i, '').replace(/-?\d{6,}$/,'').replace(/-/g, ' ').trim();
+      title = title ? 'Hot Wheels ' + title.replace(/\b\w/g, ch => ch.toUpperCase()) : 'Hot Wheels product';
+    }
+    title = title.slice(0, 180);
+
     const stockText = cardText.toLowerCase();
     let availability = 'unknown';
     if (/out of stock|notify me|sold out|currently unavailable/.test(stockText)) availability = 'out';
     else if (/add to cart|buy now|in stock/.test(stockText)) availability = 'in';
+
+    const priceText = normalize(card.find('[class*="price"],[data-testid*="price"]').text()) + ' ' + cardText;
+    const priceMatch = priceText.match(/(?:₹|rs\.?\s*)([\d,]+(?:\.\d{1,2})?)/i);
+    const price = priceMatch ? Number(priceMatch[1].replace(/,/g, '')) : null;
+
     const previous = found.get(id);
-    if (!previous || title.length > previous.title.length) found.set(id, { id, title, url: absoluteUrl, availability });
+    if (!previous || title.length > previous.title.length) found.set(id, { id, title, url: absoluteUrl, availability, price });
   });
   return [...found.values()];
 }
@@ -83,10 +105,12 @@ async function main() {
   for (const product of combined.values()) {
     const previous = oldState.products?.[product.id];
     if (!previous) {
-      await notify('New Hot Wheels listing on FirstCry', product.url, product.title);
+      await notify('New Hot Wheels listing on FirstCry', product.url,
+        \`Product: \${product.title}\nPrice: \${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: \${product.availability === 'in' ? 'IN STOCK' : product.availability === 'out' ? 'OUT OF STOCK' : 'UNKNOWN'}\`);
       alerts++;
     } else if (previous.availability !== 'in' && product.availability === 'in') {
-      await notify('Hot Wheels restock on FirstCry', product.url, `${product.title} appears available now.`);
+      await notify('Hot Wheels restock on FirstCry', product.url,
+        \`Product: \${product.title}\nPrice: \${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: IN STOCK\`);
       alerts++;
     }
   }
