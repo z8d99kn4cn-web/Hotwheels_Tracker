@@ -10,6 +10,7 @@ export interface ProductConfig {
     zepto?: string;
     firstcry?: string;
     amazon?: string;
+    flipkart?: string;
   };
   checkIntervalMinutes: number;
   notifyOnRestock: boolean;
