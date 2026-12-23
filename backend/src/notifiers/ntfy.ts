@@ -6,7 +6,6 @@ export async function sendNtfyMessage(
   title: string,
   message: string,
   clickUrl?: string,
-  imageUrl?: string
 ): Promise<boolean> {
   if (!topic) {
     console.log('ntfy topic not configured, skipping iPhone notification');
@@ -20,8 +19,6 @@ export async function sendNtfyMessage(
       'Tags': 'hot_wheels,rotating_light',
     };
     if (clickUrl) headers['Click'] = clickUrl;
-    // ntfy downloads this public product image and previews it in supported iOS app versions.
-    if (imageUrl && /^https:\/\//i.test(imageUrl)) headers['Attach'] = imageUrl;
 
     const response = await fetch(`https://ntfy.sh/${encodeURIComponent(topic)}`, {
       method: 'POST',
@@ -42,9 +39,9 @@ export async function sendNtfyMessage(
 
 export function formatNtfyRestock(results: StockResult[], productName: string, pincode: string): string {
   const lines = results.filter(r => r.available).map(r =>
-    `${r.platform.toUpperCase()}${r.price !== undefined ? ` — ₹${r.price.toLocaleString('en-IN')}` : ''}`
+    `Store: ${r.platform.toUpperCase()}\nPrice: ${r.price !== undefined ? `₹${r.price.toLocaleString('en-IN')}` : 'Not detected'}\nAvailability: IN STOCK`
   );
-  return `${productName} is back in stock!\n\n${lines.join('\n')}\n\nPincode: ${pincode}`;
+  return `Product: ${productName}\n\n${lines.join('\n\n')}\nPincode: ${pincode}`;
 }
 
 
