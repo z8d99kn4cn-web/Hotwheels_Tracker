@@ -1,24 +1,27 @@
 {
   "initializedAt": "2026-12-21T23:58:21.781Z",
-  "checkedAt": "2026-12-23T12:55:09.513Z",
+  "checkedAt": "2026-12-23T13:53:10.977Z",
   "products": {
     "23074617": {
       "id": "23074617",
       "title": "Hot Wheels Free Wheel Die Cast 1983 Porsche 928S (171/250) Toy Car - Black",
       "url": "https://www.firstcry.com/hot-wheels/hot-wheels-free-wheel-die-cast-1983-porsche-928s-171-250-toy-car-black/23074617/product-detail",
-      "availability": "unknown"
+      "availability": "out",
+      "price": null
     },
     "24776061": {
       "id": "24776061",
-      "title": "3 Years+ Detailed Hot Wheels die-cast car with smooth-rolling wheels for...",
+      "title": "Hot Wheels NISSAN SKYLINE HT 2000GT-X (244/250) Toy Car - Black",
       "url": "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-ht-2000gt-x-244-250-toy-car-black/24776061/product-detail",
-      "availability": "out"
+      "availability": "out",
+      "price": null
     },
     "25045161": {
       "id": "25045161",
       "title": "Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW -J-Importss Series #199/250 -Black",
       "url": "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail",
-      "availability": "unknown"
+      "availability": "out",
+      "price": null
     }
   }
 }
