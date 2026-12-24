@@ -122,6 +122,8 @@ export function formatStatusChangeAlert(
       message += ` - ₹${result.price.toLocaleString('en-IN')}`;
     }
     message += `\n`;
+    const productUrl = productUrls[result.platform];
+    if (productUrl) message += `🔗 <a href="${escapeHtml(productUrl)}">OPEN PRODUCT</a>\n`;
   }
 
   message += `\n🕐 ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}`;
@@ -151,6 +153,8 @@ export function formatPriceThresholdAlert(
       }
     }
     message += `\n`;
+    const productUrl = productUrls[result.platform];
+    if (productUrl) message += `🔗 <a href="${escapeHtml(productUrl)}">OPEN PRODUCT</a>\n`;
   }
 
   message += `\n🕐 ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}`;
