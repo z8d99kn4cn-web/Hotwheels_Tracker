@@ -148,6 +148,14 @@ const DEFAULT_CONFIG: Config = {
       notifyOnRestock: true,
     },
     {
+      id: 'firstcry-bmw-m4-gt3-25053204',
+      name: 'Hot Wheels BMW M4 GT3 (HW Starting Grid #73/250)',
+      pincode: '560064',
+      urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-bmw-m4-gt3-die-cast-car-hw-starting-grid-%2373-250-black/25053204/product-detail' },
+      checkIntervalMinutes: 5,
+      notifyOnRestock: true,
+    },
+    {
       id: 'firstcry-batmobile-test',
       name: 'Hot Wheels Batmobile Batman Series (Test)',
       pincode: '560064',
