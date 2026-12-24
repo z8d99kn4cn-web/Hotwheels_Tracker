@@ -116,6 +116,14 @@ const DEFAULT_CONFIG: Config = {
       notifyOnRestock: true,
     },
     {
+      id: 'firstcry-mclaren-f1-25045642',
+      name: 'Hot Wheels McLaren F1 (HW Fan Driven, Royal Blue)',
+      pincode: '560064',
+      urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-mclaren-f1-hw-fan-driven-series-die-cast-mode-royal-blue/25045642/product-detail' },
+      checkIntervalMinutes: 5,
+      notifyOnRestock: true,
+    },
+    {
       id: 'firstcry-porsche-911-turbo-cabriolet',
       name: 'Hot Wheels Porsche 911 Turbo Cabriolet',
       pincode: '560064',
