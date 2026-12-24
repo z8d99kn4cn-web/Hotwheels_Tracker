@@ -64,6 +64,13 @@ async function main() {
             'This is a TEST notification, not a restock alert.'
           ].join('\n');
           await sendNtfyMessage('🧪 Hot Wheels tracker test', details, product.urls[available.platform]);
+          if (config.telegram.enabled) {
+            await sendTelegramMessage({
+              chat_id: config.telegram.chatId,
+              text: `🧪 <b>HOT WHEELS TRACKER TEST</b>\\n\\n<b>${available.productName || product.name}</b>\\nStore: ${available.platform.toUpperCase()}\\nPrice: ${available.price !== undefined ? `₹${available.price.toLocaleString('en-IN')}` : 'Not detected'}\\n<a href="${product.urls[available.platform]}">OPEN PRODUCT</a>`,
+              parse_mode: 'HTML',
+            });
+          }
         }
         console.log('🧪 Test notification attempted for in-stock test product');
       } else {
@@ -88,11 +95,24 @@ async function main() {
           );
           const highlight = getHotWheelsHighlight(available.productName || product.name);
           if (highlight) {
+            const collectorMessage = formatNtfyRestock(
+              [available],
+              available.productName || product.name,
+              product.pincode
+            );
             await sendNtfyMessage(
               `⭐ HOT WHEELS COLLECTOR ALERT: ${highlight}!`,
-              formatNtfyRestock([available], available.productName || product.name, product.pincode),
+              collectorMessage,
               product.urls[available.platform]
             );
+            if (config.telegram.enabled) {
+              const productUrl = product.urls[available.platform];
+              await sendTelegramMessage({
+                chat_id: config.telegram.chatId,
+                text: `⭐ <b>HOT WHEELS COLLECTOR ALERT: ${highlight}!</b>\\n\\n${collectorMessage.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}${productUrl ? `\\n<a href="${productUrl.replace(/&/g, '&amp;').replace(/"/g, '&quot;')}">OPEN PRODUCT</a>` : ''}`,
+                parse_mode: 'HTML',
+              });
+            }
           }
         }
       }
