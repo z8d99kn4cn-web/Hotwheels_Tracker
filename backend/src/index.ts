@@ -74,7 +74,7 @@ async function main() {
     const previousResults = getPreviousResults(statusStore, product.id);
     
     // Check for restocks (out_of_stock -> in_stock)
-    const restockAlert = formatStatusChangeAlert(previousResults, results, product.name);
+    const restockAlert = formatStatusChangeAlert(previousResults, results, product.name, product.urls);
     if (restockAlert) {
       console.log(`   🚨 RESTOCK DETECTED!`);
       anyRestocked = true;
@@ -118,7 +118,7 @@ async function main() {
         anyPriceThresholdMet = true;
         console.log(`   🎯 PRICE THRESHOLD MET on ${priceThresholdResults.length} platform(s)!`);
         
-        const priceAlert = formatPriceThresholdAlert(priceThresholdResults, product.name, product.targetPrice);
+        const priceAlert = formatPriceThresholdAlert(priceThresholdResults, product.name, product.targetPrice, product.urls);
         for (const available of priceThresholdResults) {
           const message = formatNtfyRestock([available], available.productName || product.name, product.pincode);
           await sendNtfyMessage(
