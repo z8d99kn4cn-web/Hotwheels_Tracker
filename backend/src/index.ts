@@ -1,6 +1,6 @@
 import { config } from './config';
 import { checkAllPlatforms } from './platforms';
-import { sendTelegramMessage, formatStockAlert, formatStatusChangeAlert, formatPeriodicSummary, formatPriceThresholdAlert } from './notifiers/telegram';
+import { sendTelegramMessage, formatStockAlert, formatStatusChangeAlert, formatPriceThresholdAlert } from './notifiers/telegram';
 import { loadStatus, saveStatus, updateStatus, getPreviousResults } from './storage/status';
 import { StockResult } from './platforms/base';
 import { sendNtfyMessage, formatNtfyRestock, getHotWheelsHighlight } from './notifiers/ntfy';
@@ -14,7 +14,6 @@ async function main() {
   let anyInStock = false;
   let anyRestocked = false;
   let anyPriceThresholdMet = false;
-  const allResults: { product: typeof config.products[0]; results: StockResult[] }[] = [];
 
   // Prioritise Skyline listings, then process a small batch concurrently.
   // This reduces total run time without hammering retailer sites with unbounded traffic.
@@ -50,7 +49,6 @@ async function main() {
     console.log(`   Platforms: ${configuredPlatforms.join(', ')}`);
 
     const results = await checkAllPlatforms(product);
-    allResults.push({ product, results });
 
     // Manual-only diagnostic: verify stock detection and ntfy delivery without
     // fabricating a restock transition or changing normal notification behavior.
@@ -163,20 +161,6 @@ async function main() {
   // Save updated status
   saveStatus(statusStore);
   console.log('\n💾 Status saved');
-
-  // Send periodic summary if configured (or always for now)
-  if (config.telegram.enabled && allResults.length > 0) {
-    for (const { product, results } of allResults) {
-      // Send summary every check, or you can modify to send only on changes
-      const summary = formatPeriodicSummary(results, product.name);
-      await sendTelegramMessage({
-        chat_id: config.telegram.chatId,
-        text: summary,
-        parse_mode: 'HTML',
-      });
-      console.log(`   📱 Summary sent for ${product.name}`);
-    }
-  }
 
   console.log('\n✅ Stock check complete!');
   
