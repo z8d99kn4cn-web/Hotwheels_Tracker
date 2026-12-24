@@ -1,6 +1,6 @@
 {
   "initializedAt": "2026-12-21T23:58:21.781Z",
-  "checkedAt": "2026-12-24T11:49:13.992Z",
+  "checkedAt": "2026-12-24T12:31:22.270Z",
   "products": {
     "23074617": {
       "id": "23074617",
@@ -20,6 +20,13 @@
       "id": "25045161",
       "title": "Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW -J-Importss Series #199/250 -Black",
       "url": "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail",
+      "availability": "in",
+      "price": null
+    },
+    "25045673": {
+      "id": "25045673",
+      "title": "Hot Wheels Porsche 908-3 Gulf Racing Die Cast Car- Blue Livery",
+      "url": "https://www.firstcry.com/hot-wheels/hot-wheels-porsche-908-3-gulf-racing-die-cast-car-blue-livery/25045673/product-detail",
       "availability": "in",
       "price": null
     }
