@@ -95,7 +95,8 @@ export function formatStockAlert(results: StockResult[], productName: string): s
 export function formatStatusChangeAlert(
   previousResults: StockResult[], 
   currentResults: StockResult[], 
-  productName: string
+  productName: string,
+  productUrls: Partial<Record<StockResult['platform'], string>> = {}
 ): string | null {
   // Find platforms that went from out_of_stock -> in_stock
   const restocked: StockResult[] = [];
@@ -132,7 +133,8 @@ export function formatStatusChangeAlert(
 export function formatPriceThresholdAlert(
   results: StockResult[], 
   productName: string, 
-  targetPrice: number
+  targetPrice: number,
+  productUrls: Partial<Record<StockResult['platform'], string>> = {}
 ): string {
   let message = `🎯 <b>PRICE THRESHOLD ALERT!</b>\n\n`;
   message += `<b>${productName}</b> is available at or below your target price!\n\n`;
@@ -180,6 +182,10 @@ export function formatPeriodicSummary(results: StockResult[], productName: strin
   message += `\n🕐 ${new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}`;
 
   return message;
+}
+
+function escapeHtml(value: string): string {
+  return value.replace(/&/g, '&amp;').replace(/\"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
 function getPlatformEmoji(platform: string): string {
