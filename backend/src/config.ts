@@ -61,7 +61,7 @@ const DEFAULT_CONFIG: Config = {
     },
     {
       id: 'blinkit-1494391',
-      name: 'Hot Wheels Nissan Skyline 2000 GT-R (Japanese Imports)',
+      name: 'Hot Wheels Nissan Skyline GT-R Die Cast Car',
       pincode: '560064',
       urls: { blinkit: 'https://blinkit.com/prn/x/prid/1494391' },
       checkIntervalMinutes: 5,
