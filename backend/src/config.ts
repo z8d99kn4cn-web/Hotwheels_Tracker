@@ -60,6 +60,14 @@ const DEFAULT_CONFIG: Config = {
       notifyOnRestock: true,
     },
     {
+      id: 'blinkit-1494391',
+      name: 'Hot Wheels Nissan Skyline 2000 GT-R (Japanese Imports)',
+      pincode: '560064',
+      urls: { blinkit: 'https://blinkit.com/prn/x/prid/1494391' },
+      checkIntervalMinutes: 5,
+      notifyOnRestock: true,
+    },
+    {
       id: 'blinkit-773354',
       name: 'Hot Wheels (Blinkit 773354)',
       pincode: '560064',
