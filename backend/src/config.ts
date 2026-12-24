@@ -151,27 +151,35 @@ const DEFAULT_CONFIG: Config = {
   maxRetries: 2,
 };
 
+function applyEnvironmentConfig(loaded: Config): Config {
+  const botToken = process.env.TELEGRAM_BOT_TOKEN || loaded.telegram?.botToken || '';
+  const chatId = process.env.TELEGRAM_CHAT_ID || loaded.telegram?.chatId || '';
+  loaded.telegram = {
+    ...(loaded.telegram || DEFAULT_CONFIG.telegram),
+    botToken,
+    chatId,
+    enabled: Boolean(botToken && chatId),
+  };
+
+  const pincode = process.env.HOTWHEELS_PINCODE;
+  if (pincode) {
+    loaded.defaultPincode = pincode;
+    loaded.products = loaded.products.map(product => ({ ...product, pincode }));
+  }
+  return loaded;
+}
+
 export function loadConfig(): Config {
   try {
     if (fs.existsSync(CONFIG_PATH)) {
       const fileConfig = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf-8'));
       const loaded = { ...DEFAULT_CONFIG, ...fileConfig } as Config;
-      const pincode = process.env.HOTWHEELS_PINCODE;
-      if (pincode) {
-        loaded.defaultPincode = pincode;
-        loaded.products = loaded.products.map(product => ({ ...product, pincode }));
-      }
-      return loaded;
+      return applyEnvironmentConfig(loaded);
     }
   } catch (error) {
     console.warn('Failed to load config, using defaults:', error);
   }
-  const pincode = process.env.HOTWHEELS_PINCODE;
-  if (pincode) {
-    DEFAULT_CONFIG.defaultPincode = pincode;
-    DEFAULT_CONFIG.products = DEFAULT_CONFIG.products.map(product => ({ ...product, pincode }));
-  }
-  return DEFAULT_CONFIG;
+  return applyEnvironmentConfig(DEFAULT_CONFIG);
 }
 
 export function saveConfig(config: Config): void {
