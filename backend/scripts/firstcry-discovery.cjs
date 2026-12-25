@@ -12,13 +12,34 @@ const normalize = s => (s || '').replace(/\s+/g, ' ').trim();
 const matches = title => /\b(skyline|porsche)\b/i.test(title);
 
 async function notify(title, url, message) {
+  const botToken = process.env.TELEGRAM_BOT_TOKEN;
+  const chatId = process.env.TELEGRAM_CHAT_ID;
   if (!TOPIC) throw new Error('NTFY_TOPIC secret is missing; refusing to mark alerts as delivered.');
-  const response = await fetch(`https://ntfy.sh/${encodeURIComponent(TOPIC)}`, {
-    method: 'POST',
-    headers: { Title: title, 'Click': url, Priority: 'high', Tags: 'car,hot_wheels' },
-    body: message
-  });
-  if (!response.ok) throw new Error(`ntfy notification failed: HTTP ${response.status}`);
+  if (!botToken || !chatId) throw new Error('Telegram bot token or chat ID secret is missing; refusing to mark alerts as delivered.');
+
+  const [ntfyResponse, telegramResponse] = await Promise.all([
+    fetch(`https://ntfy.sh/${encodeURIComponent(TOPIC)}`, {
+      method: 'POST',
+      headers: { Title: title, 'Click': url, Priority: 'high', Tags: 'car,hot_wheels' },
+      body: message
+    }),
+    fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        chat_id: chatId,
+        text: `${title}\n\n${message}\n\nOpen product: ${url}`,
+        disable_web_page_preview: false
+      })
+    })
+  ]);
+
+  const telegramResult = await telegramResponse.json().catch(() => ({}));
+  if (!ntfyResponse.ok) throw new Error(`ntfy notification failed: HTTP ${ntfyResponse.status}`);
+  if (!telegramResponse.ok || telegramResult.ok !== true) {
+    throw new Error(`Telegram notification failed: HTTP ${telegramResponse.status} ${telegramResult.description || ''}`);
+  }
+  console.log('Delivered FirstCry discovery alert to both ntfy and Telegram.');
 }
 
 async function fetchProducts(source) {
