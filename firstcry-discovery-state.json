@@ -1,11 +1,18 @@
 {
   "initializedAt": "2026-12-21T23:58:21.781Z",
-  "checkedAt": "2026-12-26T17:49:26.084Z",
+  "checkedAt": "2026-12-26T18:18:21.629Z",
   "products": {
     "24776061": {
       "id": "24776061",
       "title": "Hot Wheels NISSAN SKYLINE HT 2000GT-X (244/250) Toy Car - Black",
       "url": "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-ht-2000gt-x-244-250-toy-car-black/24776061/product-detail",
+      "availability": "out",
+      "price": null
+    },
+    "25045161": {
+      "id": "25045161",
+      "title": "Hot Wheels Nissan Skyline GT-R(BNR34) Die cast car from HW -J-Importss Series #199/250 -Black",
+      "url": "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail",
       "availability": "out",
       "price": null
     }
