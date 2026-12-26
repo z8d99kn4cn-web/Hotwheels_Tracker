@@ -1,12 +1,19 @@
 {
   "initializedAt": "2026-12-21T23:58:21.781Z",
-  "checkedAt": "2026-12-26T09:13:14.674Z",
+  "checkedAt": "2026-12-26T09:53:47.734Z",
   "products": {
     "24776061": {
       "id": "24776061",
       "title": "Hot Wheels NISSAN SKYLINE HT 2000GT-X (244/250) Toy Car - Black",
       "url": "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-ht-2000gt-x-244-250-toy-car-black/24776061/product-detail",
       "availability": "out",
+      "price": null
+    },
+    "25045673": {
+      "id": "25045673",
+      "title": "Hot Wheels Porsche 908-3 Gulf Racing Die Cast Car- Blue Livery",
+      "url": "https://www.firstcry.com/hot-wheels/hot-wheels-porsche-908-3-gulf-racing-die-cast-car-blue-livery/25045673/product-detail",
+      "availability": "in",
       "price": null
     }
   }
