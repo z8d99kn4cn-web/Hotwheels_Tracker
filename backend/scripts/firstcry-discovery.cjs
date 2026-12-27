@@ -125,11 +125,13 @@ async function main() {
   let alerts = 0;
   for (const product of combined.values()) {
     const previous = oldState.products?.[product.id];
-    if (!previous) {
-      await notify('New Hot Wheels listing on FirstCry', product.url,
-        `Product: ${product.title}\nPrice: ${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: ${product.availability === 'in' ? 'IN STOCK' : product.availability === 'out' ? 'OUT OF STOCK' : 'UNKNOWN'}`);
+    if (!previous && product.availability === 'in') {
+      // Only notify about a newly discovered listing when it is actually purchasable.
+      // Never send "new listing" alerts for out-of-stock or unknown stock states.
+      await notify('Hot Wheels available on FirstCry', product.url,
+        `Product: ${product.title}\nPrice: ${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: IN STOCK`);
       alerts++;
-    } else if (previous.availability !== 'in' && product.availability === 'in') {
+    } else if (previous && previous.availability !== 'in' && product.availability === 'in') {
       await notify('Hot Wheels restock on FirstCry', product.url,
         `Product: ${product.title}\nPrice: ${product.price !== null ? '₹' + product.price.toLocaleString('en-IN') : 'Not detected'}\nStock: IN STOCK`);
       alerts++;
