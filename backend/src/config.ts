@@ -156,6 +156,14 @@ const DEFAULT_CONFIG: Config = {
       notifyOnRestock: true,
     },
     {
+      id: 'firstcry-ford-maverick-custom-25045681',
+      name: "Hot Wheels '22 Ford Maverick Custom (Maroon)",
+      pincode: '560064',
+      urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-22-ford-maverick-custom-personnalise-die-cast-car-maroon/25045681/product-detail' },
+      checkIntervalMinutes: 10,
+      notifyOnRestock: true,
+    },
+    {
       id: 'firstcry-batmobile-test',
       name: 'Hot Wheels Batmobile Batman Series (Test)',
       pincode: '560064',
