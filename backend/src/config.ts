@@ -160,7 +160,7 @@ const DEFAULT_CONFIG: Config = {
       name: "Hot Wheels '22 Ford Maverick Custom (Maroon)",
       pincode: '560064',
       urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-22-ford-maverick-custom-personnalise-die-cast-car-maroon/25045681/product-detail' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
