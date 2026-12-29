@@ -40,7 +40,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels (Blinkit 1494358)',
       pincode: '560064',
       urls: { blinkit: 'https://blinkit.com/prn/x/prid/1494358' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -48,7 +48,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels (Blinkit 1494275)',
       pincode: '560064',
       urls: { blinkit: 'https://blinkit.com/prn/x/prid/1494275' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -56,7 +56,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels (Blinkit 1454828)',
       pincode: '560064',
       urls: { blinkit: 'https://blinkit.com/prn/x/prid/1454828' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -72,7 +72,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels (Blinkit 773354)',
       pincode: '560064',
       urls: { blinkit: 'https://blinkit.com/prn/x/prid/773354' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -80,7 +80,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels (Blinkit 1454883)',
       pincode: '560064',
       urls: { blinkit: 'https://blinkit.com/prn/x/prid/1454883' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -88,7 +88,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels (Blinkit 1404184)',
       pincode: '560064',
       urls: { blinkit: 'https://blinkit.com/prn/x/prid/1404184' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -96,7 +96,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels (Blinkit 1441135)',
       pincode: '560064',
       urls: { blinkit: 'https://blinkit.com/prn/x/prid/1441135' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -104,7 +104,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels Fast & Furious Toyota Supra X1631',
       pincode: '560064',
       urls: { zepto: 'https://www.zepto.com/pn/hot-wheels-fast-furious-toyota-supra-x1631-164-scale-die-cast-toy-car-with-elevated-deco-execution/pvid/09e71825-0fd9-4165-9c22-810bb44739c8?marketplaceType=SUPER_SAVER' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -112,7 +112,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels Toyota Supra Premium Fast & Furious',
       pincode: '560064',
       urls: { zepto: 'https://www.zepto.com/pn/hot-wheels-toyota-supra-premium-fast-furious-164-scale-die-cast-car-for-collectors/pvid/1870ce56-d9b7-429d-8924-4f6f427f9e60?marketplaceType=SUPER_SAVER' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -120,7 +120,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels Ferrari 308 GTS',
       pincode: '560064',
       urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-33-250-red/25052440/product-detail' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -136,7 +136,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels Porsche 911 Turbo Cabriolet',
       pincode: '560064',
       urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-turbo-cabriolet-die-cast-car-silver-with-black/25045680/product-detail?ref=wishlink' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -144,7 +144,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels Ford GT40',
       pincode: '560064',
       urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black/25052763/product-detail' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
     {
@@ -168,7 +168,7 @@ const DEFAULT_CONFIG: Config = {
       name: 'Hot Wheels Batmobile Batman Series (Test)',
       pincode: '560064',
       urls: { firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-batmobile-batman-series-die-cast-model-purple/25045654/product-detail' },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
     },
   ],
