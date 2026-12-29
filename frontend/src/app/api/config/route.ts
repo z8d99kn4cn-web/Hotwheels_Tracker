@@ -39,7 +39,7 @@ const DEFAULT_CONFIG: TrackerConfig = {
       urls: {
         firstcry: 'https://www.firstcry.com/hot-wheels/hot-wheels-premium-fast-and-furious-die-cast-toy-car-for-adult-collectors-orange/21161951/product-detail',
       },
-      checkIntervalMinutes: 10,
+      checkIntervalMinutes: 5,
       notifyOnRestock: true,
       targetPrice: 199,
     },
