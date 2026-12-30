@@ -2,25 +2,24 @@
   "blinkit-1494358": {
     "productId": "blinkit-1494358",
     "productName": "Hot Wheels (Blinkit 1494358)",
-    "lastCheck": "2026-12-30T13:37:34.555Z",
+    "lastCheck": "2026-12-30T14:27:29.828Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "blinkit-1494358",
         "productName": "Hot Wheels (Blinkit 1494358)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:32.962Z",
-        "stockLevel": "out_of_stock",
-        "imageUrl": "https://cdn.grofers.com/da/cms-assets/cms/product/d2ea50a3ecdd4ac8a6129afbc1a876a3.jpg",
-        "price": 199,
-        "currency": "INR"
+        "checkedAt": "2026-12-30T14:27:28.500Z",
+        "stockLevel": "unknown",
+        "currency": "INR",
+        "error": "Could not determine stock status from page"
       },
       {
         "platform": "zepto",
         "productId": "blinkit-1494358",
         "productName": "Hot Wheels (Blinkit 1494358)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.555Z",
+        "checkedAt": "2026-12-30T14:27:29.827Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -29,7 +28,7 @@
         "productId": "blinkit-1494358",
         "productName": "Hot Wheels (Blinkit 1494358)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.555Z",
+        "checkedAt": "2026-12-30T14:27:29.827Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -38,7 +37,7 @@
         "productId": "blinkit-1494358",
         "productName": "Hot Wheels (Blinkit 1494358)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.555Z",
+        "checkedAt": "2026-12-30T14:27:29.828Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -47,35 +46,34 @@
         "productId": "blinkit-1494358",
         "productName": "Hot Wheels (Blinkit 1494358)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.555Z",
+        "checkedAt": "2026-12-30T14:27:29.828Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "blinkit-1494275": {
     "productId": "blinkit-1494275",
     "productName": "Hot Wheels (Blinkit 1494275)",
-    "lastCheck": "2026-12-30T13:37:35.593Z",
+    "lastCheck": "2026-12-30T14:27:30.867Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "blinkit-1494275",
         "productName": "Hot Wheels (Blinkit 1494275)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.068Z",
-        "stockLevel": "out_of_stock",
-        "imageUrl": "https://cdn.grofers.com/da/cms-assets/cms/product/0ca624e704d4474da823f8ccaa813b93.jpg",
-        "price": 199,
-        "currency": "INR"
+        "checkedAt": "2026-12-30T14:27:29.769Z",
+        "stockLevel": "unknown",
+        "currency": "INR",
+        "error": "Could not determine stock status from page"
       },
       {
         "platform": "zepto",
         "productId": "blinkit-1494275",
         "productName": "Hot Wheels (Blinkit 1494275)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.593Z",
+        "checkedAt": "2026-12-30T14:27:30.867Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -84,7 +82,7 @@
         "productId": "blinkit-1494275",
         "productName": "Hot Wheels (Blinkit 1494275)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.593Z",
+        "checkedAt": "2026-12-30T14:27:30.867Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -93,7 +91,7 @@
         "productId": "blinkit-1494275",
         "productName": "Hot Wheels (Blinkit 1494275)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.593Z",
+        "checkedAt": "2026-12-30T14:27:30.867Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -102,35 +100,34 @@
         "productId": "blinkit-1494275",
         "productName": "Hot Wheels (Blinkit 1494275)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.593Z",
+        "checkedAt": "2026-12-30T14:27:30.867Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "blinkit-1454828": {
     "productId": "blinkit-1454828",
     "productName": "Hot Wheels (Blinkit 1454828)",
-    "lastCheck": "2026-12-30T13:37:35.651Z",
+    "lastCheck": "2026-12-30T14:27:30.967Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "blinkit-1454828",
         "productName": "Hot Wheels (Blinkit 1454828)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.069Z",
-        "stockLevel": "out_of_stock",
-        "imageUrl": "https://cdn.grofers.com/da/cms-assets/cms/product/c21c44c7d7794a1ba4ed39c580450a42.jpg",
-        "price": 549,
-        "currency": "INR"
+        "checkedAt": "2026-12-30T14:27:29.828Z",
+        "stockLevel": "unknown",
+        "currency": "INR",
+        "error": "Could not determine stock status from page"
       },
       {
         "platform": "zepto",
         "productId": "blinkit-1454828",
         "productName": "Hot Wheels (Blinkit 1454828)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.651Z",
+        "checkedAt": "2026-12-30T14:27:30.967Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -139,7 +136,7 @@
         "productId": "blinkit-1454828",
         "productName": "Hot Wheels (Blinkit 1454828)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.651Z",
+        "checkedAt": "2026-12-30T14:27:30.967Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -148,7 +145,7 @@
         "productId": "blinkit-1454828",
         "productName": "Hot Wheels (Blinkit 1454828)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.651Z",
+        "checkedAt": "2026-12-30T14:27:30.967Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -157,35 +154,34 @@
         "productId": "blinkit-1454828",
         "productName": "Hot Wheels (Blinkit 1454828)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.651Z",
+        "checkedAt": "2026-12-30T14:27:30.967Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "blinkit-773354": {
     "productId": "blinkit-773354",
     "productName": "Hot Wheels (Blinkit 773354)",
-    "lastCheck": "2026-12-30T13:37:36.165Z",
+    "lastCheck": "2026-12-30T14:27:31.159Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "blinkit-773354",
         "productName": "Hot Wheels (Blinkit 773354)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.555Z",
-        "stockLevel": "out_of_stock",
-        "imageUrl": "https://cdn.grofers.com/da/cms-assets/cms/product/703297e13f00425db43c770074cbf1b9.jpeg",
-        "price": 357,
-        "currency": "INR"
+        "checkedAt": "2026-12-30T14:27:30.072Z",
+        "stockLevel": "unknown",
+        "currency": "INR",
+        "error": "Could not determine stock status from page"
       },
       {
         "platform": "zepto",
         "productId": "blinkit-773354",
         "productName": "Hot Wheels (Blinkit 773354)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.165Z",
+        "checkedAt": "2026-12-30T14:27:31.159Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -194,7 +190,7 @@
         "productId": "blinkit-773354",
         "productName": "Hot Wheels (Blinkit 773354)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.165Z",
+        "checkedAt": "2026-12-30T14:27:31.159Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -203,7 +199,7 @@
         "productId": "blinkit-773354",
         "productName": "Hot Wheels (Blinkit 773354)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.165Z",
+        "checkedAt": "2026-12-30T14:27:31.159Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -212,35 +208,34 @@
         "productId": "blinkit-773354",
         "productName": "Hot Wheels (Blinkit 773354)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.165Z",
+        "checkedAt": "2026-12-30T14:27:31.159Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "blinkit-1454883": {
     "productId": "blinkit-1454883",
     "productName": "Hot Wheels (Blinkit 1454883)",
-    "lastCheck": "2026-12-30T13:37:36.397Z",
+    "lastCheck": "2026-12-30T14:27:31.328Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "blinkit-1454883",
         "productName": "Hot Wheels (Blinkit 1454883)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.774Z",
-        "stockLevel": "out_of_stock",
-        "imageUrl": "https://cdn.grofers.com/da/cms-assets/cms/product/1f26b875893b4a589573ffbb400bdcbe.jpg",
-        "price": 549,
-        "currency": "INR"
+        "checkedAt": "2026-12-30T14:27:30.225Z",
+        "stockLevel": "unknown",
+        "currency": "INR",
+        "error": "Could not determine stock status from page"
       },
       {
         "platform": "zepto",
         "productId": "blinkit-1454883",
         "productName": "Hot Wheels (Blinkit 1454883)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.397Z",
+        "checkedAt": "2026-12-30T14:27:31.328Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -249,7 +244,7 @@
         "productId": "blinkit-1454883",
         "productName": "Hot Wheels (Blinkit 1454883)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.397Z",
+        "checkedAt": "2026-12-30T14:27:31.328Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -258,7 +253,7 @@
         "productId": "blinkit-1454883",
         "productName": "Hot Wheels (Blinkit 1454883)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.397Z",
+        "checkedAt": "2026-12-30T14:27:31.328Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -267,35 +262,34 @@
         "productId": "blinkit-1454883",
         "productName": "Hot Wheels (Blinkit 1454883)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.397Z",
+        "checkedAt": "2026-12-30T14:27:31.328Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "blinkit-1404184": {
     "productId": "blinkit-1404184",
     "productName": "Hot Wheels (Blinkit 1404184)",
-    "lastCheck": "2026-12-30T13:37:37.133Z",
+    "lastCheck": "2026-12-30T14:27:31.967Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "blinkit-1404184",
         "productName": "Hot Wheels (Blinkit 1404184)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.593Z",
-        "stockLevel": "out_of_stock",
-        "imageUrl": "https://cdn.grofers.com/da/cms-assets/cms/product/8c47f12bb19646ad83d905a2bf9d849d.jpg",
-        "price": 179,
-        "currency": "INR"
+        "checkedAt": "2026-12-30T14:27:30.867Z",
+        "stockLevel": "unknown",
+        "currency": "INR",
+        "error": "Could not determine stock status from page"
       },
       {
         "platform": "zepto",
         "productId": "blinkit-1404184",
         "productName": "Hot Wheels (Blinkit 1404184)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.133Z",
+        "checkedAt": "2026-12-30T14:27:31.966Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -304,7 +298,7 @@
         "productId": "blinkit-1404184",
         "productName": "Hot Wheels (Blinkit 1404184)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.133Z",
+        "checkedAt": "2026-12-30T14:27:31.966Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -313,7 +307,7 @@
         "productId": "blinkit-1404184",
         "productName": "Hot Wheels (Blinkit 1404184)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.133Z",
+        "checkedAt": "2026-12-30T14:27:31.966Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -322,35 +316,34 @@
         "productId": "blinkit-1404184",
         "productName": "Hot Wheels (Blinkit 1404184)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.133Z",
+        "checkedAt": "2026-12-30T14:27:31.966Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "blinkit-1441135": {
     "productId": "blinkit-1441135",
     "productName": "Hot Wheels (Blinkit 1441135)",
-    "lastCheck": "2026-12-30T13:37:37.229Z",
+    "lastCheck": "2026-12-30T14:27:32.081Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "blinkit-1441135",
         "productName": "Hot Wheels (Blinkit 1441135)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:35.651Z",
-        "stockLevel": "out_of_stock",
-        "imageUrl": "https://cdn.grofers.com/da/cms-assets/cms/product/2e87aafe133e4addb6454ef995d01569.jpg",
-        "price": 299,
-        "currency": "INR"
+        "checkedAt": "2026-12-30T14:27:30.967Z",
+        "stockLevel": "unknown",
+        "currency": "INR",
+        "error": "Could not determine stock status from page"
       },
       {
         "platform": "zepto",
         "productId": "blinkit-1441135",
         "productName": "Hot Wheels (Blinkit 1441135)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.229Z",
+        "checkedAt": "2026-12-30T14:27:32.081Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -359,7 +352,7 @@
         "productId": "blinkit-1441135",
         "productName": "Hot Wheels (Blinkit 1441135)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.229Z",
+        "checkedAt": "2026-12-30T14:27:32.081Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -368,7 +361,7 @@
         "productId": "blinkit-1441135",
         "productName": "Hot Wheels (Blinkit 1441135)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.229Z",
+        "checkedAt": "2026-12-30T14:27:32.081Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -377,24 +370,24 @@
         "productId": "blinkit-1441135",
         "productName": "Hot Wheels (Blinkit 1441135)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.229Z",
+        "checkedAt": "2026-12-30T14:27:32.081Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "zepto-supra-x1631": {
     "productId": "zepto-supra-x1631",
     "productName": "Hot Wheels Fast & Furious Toyota Supra X1631",
-    "lastCheck": "2026-12-30T13:37:37.195Z",
+    "lastCheck": "2026-12-30T14:27:32.201Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "zepto-supra-x1631",
         "productName": "Hot Wheels Fast & Furious Toyota Supra X1631",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.165Z",
+        "checkedAt": "2026-12-30T14:27:31.159Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -403,7 +396,7 @@
         "productId": "zepto-supra-x1631",
         "productName": "Hot Wheels Fast & Furious Toyota Supra X1631",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.165Z",
+        "checkedAt": "2026-12-30T14:27:31.160Z",
         "stockLevel": "unknown",
         "currency": "INR",
         "error": "Could not determine stock status from page"
@@ -413,7 +406,7 @@
         "productId": "zepto-supra-x1631",
         "productName": "Hot Wheels Fast & Furious Toyota Supra X1631",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.195Z",
+        "checkedAt": "2026-12-30T14:27:32.201Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -422,7 +415,7 @@
         "productId": "zepto-supra-x1631",
         "productName": "Hot Wheels Fast & Furious Toyota Supra X1631",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.195Z",
+        "checkedAt": "2026-12-30T14:27:32.201Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -431,24 +424,24 @@
         "productId": "zepto-supra-x1631",
         "productName": "Hot Wheels Fast & Furious Toyota Supra X1631",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.195Z",
+        "checkedAt": "2026-12-30T14:27:32.201Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "zepto-supra-premium": {
     "productId": "zepto-supra-premium",
     "productName": "Hot Wheels Toyota Supra Premium Fast & Furious",
-    "lastCheck": "2026-12-30T13:37:37.403Z",
+    "lastCheck": "2026-12-30T14:27:32.335Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "zepto-supra-premium",
         "productName": "Hot Wheels Toyota Supra Premium Fast & Furious",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.397Z",
+        "checkedAt": "2026-12-30T14:27:31.328Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -457,7 +450,7 @@
         "productId": "zepto-supra-premium",
         "productName": "Hot Wheels Toyota Supra Premium Fast & Furious",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:36.398Z",
+        "checkedAt": "2026-12-30T14:27:31.328Z",
         "stockLevel": "unknown",
         "currency": "INR",
         "error": "Could not determine stock status from page"
@@ -467,7 +460,7 @@
         "productId": "zepto-supra-premium",
         "productName": "Hot Wheels Toyota Supra Premium Fast & Furious",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.403Z",
+        "checkedAt": "2026-12-30T14:27:32.334Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -476,7 +469,7 @@
         "productId": "zepto-supra-premium",
         "productName": "Hot Wheels Toyota Supra Premium Fast & Furious",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.403Z",
+        "checkedAt": "2026-12-30T14:27:32.334Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -485,24 +478,24 @@
         "productId": "zepto-supra-premium",
         "productName": "Hot Wheels Toyota Supra Premium Fast & Furious",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.403Z",
+        "checkedAt": "2026-12-30T14:27:32.334Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "firstcry-ferrari-308-gts": {
     "productId": "firstcry-ferrari-308-gts",
     "productName": "Hot Wheels Ferrari 308 GTS",
-    "lastCheck": "2026-12-30T13:37:38.217Z",
+    "lastCheck": "2026-12-30T14:27:33.541Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-ferrari-308-gts",
         "productName": "Hot Wheels Ferrari 308 GTS",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.134Z",
+        "checkedAt": "2026-12-30T14:27:31.967Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -511,17 +504,19 @@
         "productId": "firstcry-ferrari-308-gts",
         "productName": "Hot Wheels Ferrari 308 GTS",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.134Z",
+        "checkedAt": "2026-12-30T14:27:31.967Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-ferrari-308-gts",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Ferrari 308 GTS",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.178Z",
+        "checkedAt": "2026-12-30T14:27:32.303Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-ferrari-308-gts-die-cast-carferrari-series-33-250-red-25052440zzsq.jpg",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -530,7 +525,7 @@
         "productId": "firstcry-ferrari-308-gts",
         "productName": "Hot Wheels Ferrari 308 GTS",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.216Z",
+        "checkedAt": "2026-12-30T14:27:33.541Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -539,24 +534,24 @@
         "productId": "firstcry-ferrari-308-gts",
         "productName": "Hot Wheels Ferrari 308 GTS",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.216Z",
+        "checkedAt": "2026-12-30T14:27:33.541Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "firstcry-porsche-911-turbo-cabriolet": {
     "productId": "firstcry-porsche-911-turbo-cabriolet",
     "productName": "Hot Wheels Porsche 911 Turbo Cabriolet",
-    "lastCheck": "2026-12-30T13:37:38.294Z",
+    "lastCheck": "2026-12-30T14:27:33.958Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-porsche-911-turbo-cabriolet",
         "productName": "Hot Wheels Porsche 911 Turbo Cabriolet",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.195Z",
+        "checkedAt": "2026-12-30T14:27:32.081Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -565,17 +560,19 @@
         "productId": "firstcry-porsche-911-turbo-cabriolet",
         "productName": "Hot Wheels Porsche 911 Turbo Cabriolet",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.195Z",
+        "checkedAt": "2026-12-30T14:27:32.081Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-porsche-911-turbo-cabriolet",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Porsche 911 Turbo Cabriolet",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.244Z",
+        "checkedAt": "2026-12-30T14:27:32.374Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-porsche-911-turbo-cabriolet-die-cast-car-silver-with-black-25045680zzsq.webp",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -584,7 +581,7 @@
         "productId": "firstcry-porsche-911-turbo-cabriolet",
         "productName": "Hot Wheels Porsche 911 Turbo Cabriolet",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.294Z",
+        "checkedAt": "2026-12-30T14:27:33.958Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -593,24 +590,24 @@
         "productId": "firstcry-porsche-911-turbo-cabriolet",
         "productName": "Hot Wheels Porsche 911 Turbo Cabriolet",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.294Z",
+        "checkedAt": "2026-12-30T14:27:33.958Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "firstcry-ford-gt40": {
     "productId": "firstcry-ford-gt40",
     "productName": "Hot Wheels Ford GT40",
-    "lastCheck": "2026-12-30T13:37:38.364Z",
+    "lastCheck": "2026-12-30T14:27:33.825Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-ford-gt40",
         "productName": "Hot Wheels Ford GT40",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.229Z",
+        "checkedAt": "2026-12-30T14:27:32.201Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -619,17 +616,19 @@
         "productId": "firstcry-ford-gt40",
         "productName": "Hot Wheels Ford GT40",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.229Z",
+        "checkedAt": "2026-12-30T14:27:32.201Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-ford-gt40",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Ford GT40",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.310Z",
+        "checkedAt": "2026-12-30T14:27:32.648Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-ford-gt40-die-cast-car-mid-engines-series-21-250-black-25052763zzsq.jpg",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -638,7 +637,7 @@
         "productId": "firstcry-ford-gt40",
         "productName": "Hot Wheels Ford GT40",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.364Z",
+        "checkedAt": "2026-12-30T14:27:33.825Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -647,12 +646,12 @@
         "productId": "firstcry-ford-gt40",
         "productName": "Hot Wheels Ford GT40",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.364Z",
+        "checkedAt": "2026-12-30T14:27:33.825Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 277
+    "consecutiveOutOfStock": 278
   },
   "firstcry-batmobile-test": {
     "productId": "firstcry-batmobile-test",
@@ -704,25 +703,24 @@
   "blinkit-1493293": {
     "productId": "blinkit-1493293",
     "productName": "Hot Wheels (Blinkit 1493293)",
-    "lastCheck": "2026-12-30T13:37:34.774Z",
+    "lastCheck": "2026-12-30T14:27:29.769Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "blinkit-1493293",
         "productName": "Hot Wheels (Blinkit 1493293)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:32.963Z",
-        "stockLevel": "out_of_stock",
-        "imageUrl": "https://cdn.grofers.com/da/cms-assets/cms/product/c6fa1b295a6b4c7f9f614f5540e3c234.jpg",
-        "price": 199,
-        "currency": "INR"
+        "checkedAt": "2026-12-30T14:27:28.502Z",
+        "stockLevel": "unknown",
+        "currency": "INR",
+        "error": "Could not determine stock status from page"
       },
       {
         "platform": "zepto",
         "productId": "blinkit-1493293",
         "productName": "Hot Wheels (Blinkit 1493293)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.774Z",
+        "checkedAt": "2026-12-30T14:27:29.768Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -731,7 +729,7 @@
         "productId": "blinkit-1493293",
         "productName": "Hot Wheels (Blinkit 1493293)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.774Z",
+        "checkedAt": "2026-12-30T14:27:29.768Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -740,7 +738,7 @@
         "productId": "blinkit-1493293",
         "productName": "Hot Wheels (Blinkit 1493293)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.774Z",
+        "checkedAt": "2026-12-30T14:27:29.768Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -749,24 +747,24 @@
         "productId": "blinkit-1493293",
         "productName": "Hot Wheels (Blinkit 1493293)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.774Z",
+        "checkedAt": "2026-12-30T14:27:29.768Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 273
+    "consecutiveOutOfStock": 274
   },
   "firstcry-nissan-skyline-2000-gtr": {
     "productId": "firstcry-nissan-skyline-2000-gtr",
     "productName": "Hot Wheels Nissan Skyline 2000 GT-R",
-    "lastCheck": "2026-12-30T13:37:34.069Z",
+    "lastCheck": "2026-12-30T14:27:30.072Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-nissan-skyline-2000-gtr",
         "productName": "Hot Wheels Nissan Skyline 2000 GT-R",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:32.950Z",
+        "checkedAt": "2026-12-30T14:27:28.481Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -775,17 +773,19 @@
         "productId": "firstcry-nissan-skyline-2000-gtr",
         "productName": "Hot Wheels Nissan Skyline 2000 GT-R",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:32.950Z",
+        "checkedAt": "2026-12-30T14:27:28.481Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-nissan-skyline-2000-gtr",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Nissan Skyline 2000 GT-R",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:33.027Z",
+        "checkedAt": "2026-12-30T14:27:28.930Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-nissan-skyline-2000-gt-r-die-cast-free-wheel-toy-car-light-grey-24761908zzsq.webp",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -794,7 +794,7 @@
         "productId": "firstcry-nissan-skyline-2000-gtr",
         "productName": "Hot Wheels Nissan Skyline 2000 GT-R",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.069Z",
+        "checkedAt": "2026-12-30T14:27:30.072Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -803,24 +803,24 @@
         "productId": "firstcry-nissan-skyline-2000-gtr",
         "productName": "Hot Wheels Nissan Skyline 2000 GT-R",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.069Z",
+        "checkedAt": "2026-12-30T14:27:30.072Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 273
+    "consecutiveOutOfStock": 274
   },
   "firstcry-dark-knight-batmobile-24503746": {
     "productId": "firstcry-dark-knight-batmobile-24503746",
     "productName": "Hot Wheels The Dark Knight Batmobile",
-    "lastCheck": "2026-12-30T13:37:38.496Z",
+    "lastCheck": "2026-12-30T14:27:33.793Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-dark-knight-batmobile-24503746",
         "productName": "Hot Wheels The Dark Knight Batmobile",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.403Z",
+        "checkedAt": "2026-12-30T14:27:32.335Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -829,17 +829,19 @@
         "productId": "firstcry-dark-knight-batmobile-24503746",
         "productName": "Hot Wheels The Dark Knight Batmobile",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.403Z",
+        "checkedAt": "2026-12-30T14:27:32.335Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-dark-knight-batmobile-24503746",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels The Dark Knight Batmobile",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:37.456Z",
+        "checkedAt": "2026-12-30T14:27:32.631Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-the-dark-knight-batmobile-die-cast-free-wheel-toy-car-black-24503746zzsq.webp",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -848,7 +850,7 @@
         "productId": "firstcry-dark-knight-batmobile-24503746",
         "productName": "Hot Wheels The Dark Knight Batmobile",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.496Z",
+        "checkedAt": "2026-12-30T14:27:33.793Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -857,24 +859,24 @@
         "productId": "firstcry-dark-knight-batmobile-24503746",
         "productName": "Hot Wheels The Dark Knight Batmobile",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.496Z",
+        "checkedAt": "2026-12-30T14:27:33.793Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 273
+    "consecutiveOutOfStock": 274
   },
   "firstcry-mitsubishi-eclipse-24342826": {
     "productId": "firstcry-mitsubishi-eclipse-24342826",
     "productName": "Hot Wheels 1995 Mitsubishi Eclipse",
-    "lastCheck": "2026-12-30T13:37:39.302Z",
+    "lastCheck": "2026-12-30T14:27:35.627Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-mitsubishi-eclipse-24342826",
         "productName": "Hot Wheels 1995 Mitsubishi Eclipse",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.217Z",
+        "checkedAt": "2026-12-30T14:27:33.542Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -883,17 +885,18 @@
         "productId": "firstcry-mitsubishi-eclipse-24342826",
         "productName": "Hot Wheels 1995 Mitsubishi Eclipse",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.217Z",
+        "checkedAt": "2026-12-30T14:27:33.542Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-mitsubishi-eclipse-24342826",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels 1995 Mitsubishi Eclipse",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.266Z",
+        "checkedAt": "2026-12-30T14:27:33.910Z",
         "stockLevel": "unknown",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -902,7 +905,7 @@
         "productId": "firstcry-mitsubishi-eclipse-24342826",
         "productName": "Hot Wheels 1995 Mitsubishi Eclipse",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.302Z",
+        "checkedAt": "2026-12-30T14:27:35.627Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -911,24 +914,24 @@
         "productId": "firstcry-mitsubishi-eclipse-24342826",
         "productName": "Hot Wheels 1995 Mitsubishi Eclipse",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.302Z",
+        "checkedAt": "2026-12-30T14:27:35.627Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 273
+    "consecutiveOutOfStock": 274
   },
   "firstcry-datsun-sunny-coupe-24236112": {
     "productId": "firstcry-datsun-sunny-coupe-24236112",
     "productName": "Hot Wheels Datsun Sunny Coupe 1972",
-    "lastCheck": "2026-12-30T13:37:39.426Z",
+    "lastCheck": "2026-12-30T14:27:36.418Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-datsun-sunny-coupe-24236112",
         "productName": "Hot Wheels Datsun Sunny Coupe 1972",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.294Z",
+        "checkedAt": "2026-12-30T14:27:33.793Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -937,17 +940,19 @@
         "productId": "firstcry-datsun-sunny-coupe-24236112",
         "productName": "Hot Wheels Datsun Sunny Coupe 1972",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.294Z",
+        "checkedAt": "2026-12-30T14:27:33.793Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-datsun-sunny-coupe-24236112",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Datsun Sunny Coupe 1972",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.342Z",
+        "checkedAt": "2026-12-30T14:27:34.181Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-datsun-sunny-coupe-1972-toy-car-die-cast-model-with-realistic-design-orange-24236112zzsq.webp",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -956,7 +961,7 @@
         "productId": "firstcry-datsun-sunny-coupe-24236112",
         "productName": "Hot Wheels Datsun Sunny Coupe 1972",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.426Z",
+        "checkedAt": "2026-12-30T14:27:36.418Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -965,24 +970,24 @@
         "productId": "firstcry-datsun-sunny-coupe-24236112",
         "productName": "Hot Wheels Datsun Sunny Coupe 1972",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.426Z",
+        "checkedAt": "2026-12-30T14:27:36.418Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 273
+    "consecutiveOutOfStock": 274
   },
   "firstcry-ferrari-sf90-stradale-23075648": {
     "productId": "firstcry-ferrari-sf90-stradale-23075648",
     "productName": "Hot Wheels Ferrari SF90 Stradale",
-    "lastCheck": "2026-12-30T13:37:39.445Z",
+    "lastCheck": "2026-12-30T14:27:35.690Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-ferrari-sf90-stradale-23075648",
         "productName": "Hot Wheels Ferrari SF90 Stradale",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.364Z",
+        "checkedAt": "2026-12-30T14:27:33.825Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -991,17 +996,19 @@
         "productId": "firstcry-ferrari-sf90-stradale-23075648",
         "productName": "Hot Wheels Ferrari SF90 Stradale",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.364Z",
+        "checkedAt": "2026-12-30T14:27:33.825Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-ferrari-sf90-stradale-23075648",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Ferrari SF90 Stradale",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.406Z",
+        "checkedAt": "2026-12-30T14:27:34.129Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-ferrari-sf90-stradale-41-250-die-cast-toy-car-black-23075648zzsq.jpg",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -1010,7 +1017,7 @@
         "productId": "firstcry-ferrari-sf90-stradale-23075648",
         "productName": "Hot Wheels Ferrari SF90 Stradale",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.445Z",
+        "checkedAt": "2026-12-30T14:27:35.690Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1019,24 +1026,24 @@
         "productId": "firstcry-ferrari-sf90-stradale-23075648",
         "productName": "Hot Wheels Ferrari SF90 Stradale",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.445Z",
+        "checkedAt": "2026-12-30T14:27:35.690Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 273
+    "consecutiveOutOfStock": 274
   },
   "firstcry-oracle-red-bull-f1-22592486": {
     "productId": "firstcry-oracle-red-bull-f1-22592486",
     "productName": "Hot Wheels Premium Oracle Red Bull Racing Formula 1 Team",
-    "lastCheck": "2026-12-30T13:37:39.580Z",
+    "lastCheck": "2026-12-30T14:27:35.552Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-oracle-red-bull-f1-22592486",
         "productName": "Hot Wheels Premium Oracle Red Bull Racing Formula 1 Team",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.497Z",
+        "checkedAt": "2026-12-30T14:27:33.958Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1045,17 +1052,19 @@
         "productId": "firstcry-oracle-red-bull-f1-22592486",
         "productName": "Hot Wheels Premium Oracle Red Bull Racing Formula 1 Team",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.497Z",
+        "checkedAt": "2026-12-30T14:27:33.958Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-oracle-red-bull-f1-22592486",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Premium Oracle Red Bull Racing Formula 1 Team",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:38.541Z",
+        "checkedAt": "2026-12-30T14:27:34.301Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-premium-oracle-red-bull-racing-formula-1-team-die-cast-car-multicolor-22592486zzsq.jpg",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -1064,7 +1073,7 @@
         "productId": "firstcry-oracle-red-bull-f1-22592486",
         "productName": "Hot Wheels Premium Oracle Red Bull Racing Formula 1 Team",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.580Z",
+        "checkedAt": "2026-12-30T14:27:35.552Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1073,24 +1082,24 @@
         "productId": "firstcry-oracle-red-bull-f1-22592486",
         "productName": "Hot Wheels Premium Oracle Red Bull Racing Formula 1 Team",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.580Z",
+        "checkedAt": "2026-12-30T14:27:35.552Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 273
+    "consecutiveOutOfStock": 274
   },
   "firstcry-nissan-skyline-bnr34-25045161": {
     "productId": "firstcry-nissan-skyline-bnr34-25045161",
     "productName": "Hot Wheels Nissan Skyline GT-R (BNR34) HW J-Imports #199/250",
-    "lastCheck": "2026-12-30T13:37:34.068Z",
+    "lastCheck": "2026-12-30T14:27:30.225Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-nissan-skyline-bnr34-25045161",
         "productName": "Hot Wheels Nissan Skyline GT-R (BNR34) HW J-Imports #199/250",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:32.960Z",
+        "checkedAt": "2026-12-30T14:27:28.497Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1099,17 +1108,19 @@
         "productId": "firstcry-nissan-skyline-bnr34-25045161",
         "productName": "Hot Wheels Nissan Skyline GT-R (BNR34) HW J-Imports #199/250",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:32.960Z",
+        "checkedAt": "2026-12-30T14:27:28.497Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-nissan-skyline-bnr34-25045161",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Nissan Skyline GT-R (BNR34) HW J-Imports #199/250",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:33.020Z",
+        "checkedAt": "2026-12-30T14:27:28.925Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black-25045161zzsq.webp",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -1118,7 +1129,7 @@
         "productId": "firstcry-nissan-skyline-bnr34-25045161",
         "productName": "Hot Wheels Nissan Skyline GT-R (BNR34) HW J-Imports #199/250",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.067Z",
+        "checkedAt": "2026-12-30T14:27:30.225Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1127,24 +1138,24 @@
         "productId": "firstcry-nissan-skyline-bnr34-25045161",
         "productName": "Hot Wheels Nissan Skyline GT-R (BNR34) HW J-Imports #199/250",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:34.067Z",
+        "checkedAt": "2026-12-30T14:27:30.225Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 259
+    "consecutiveOutOfStock": 260
   },
   "firstcry-porsche-911-gt3-rs-cyan-25045656": {
     "productId": "firstcry-porsche-911-gt3-rs-cyan-25045656",
     "productName": "Hot Wheels Porsche 911 GT3 RS (Cyan)",
-    "lastCheck": "2026-12-30T13:37:40.510Z",
+    "lastCheck": "2026-12-30T14:27:37.504Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-porsche-911-gt3-rs-cyan-25045656",
         "productName": "Hot Wheels Porsche 911 GT3 RS (Cyan)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.427Z",
+        "checkedAt": "2026-12-30T14:27:35.627Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1153,17 +1164,19 @@
         "productId": "firstcry-porsche-911-gt3-rs-cyan-25045656",
         "productName": "Hot Wheels Porsche 911 GT3 RS (Cyan)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.427Z",
+        "checkedAt": "2026-12-30T14:27:35.627Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-porsche-911-gt3-rs-cyan-25045656",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Porsche 911 GT3 RS (Cyan)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.472Z",
+        "checkedAt": "2026-12-30T14:27:35.943Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-porsche-911-gt3-rs-die-cast-model-cyan-25045656zzsq.webp",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -1172,7 +1185,7 @@
         "productId": "firstcry-porsche-911-gt3-rs-cyan-25045656",
         "productName": "Hot Wheels Porsche 911 GT3 RS (Cyan)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.510Z",
+        "checkedAt": "2026-12-30T14:27:37.504Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1181,24 +1194,24 @@
         "productId": "firstcry-porsche-911-gt3-rs-cyan-25045656",
         "productName": "Hot Wheels Porsche 911 GT3 RS (Cyan)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.510Z",
+        "checkedAt": "2026-12-30T14:27:37.504Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 246
+    "consecutiveOutOfStock": 247
   },
   "firstcry-mazda-rx-3-25045658": {
     "productId": "firstcry-mazda-rx-3-25045658",
     "productName": "Hot Wheels Mazda RX-3 (Turquoise) HW Compact Kings",
-    "lastCheck": "2026-12-30T13:37:40.662Z",
+    "lastCheck": "2026-12-30T14:27:37.972Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-mazda-rx-3-25045658",
         "productName": "Hot Wheels Mazda RX-3 (Turquoise) HW Compact Kings",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.580Z",
+        "checkedAt": "2026-12-30T14:27:36.418Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1207,17 +1220,19 @@
         "productId": "firstcry-mazda-rx-3-25045658",
         "productName": "Hot Wheels Mazda RX-3 (Turquoise) HW Compact Kings",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.580Z",
+        "checkedAt": "2026-12-30T14:27:36.418Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-mazda-rx-3-25045658",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels Mazda RX-3 (Turquoise) HW Compact Kings",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.625Z",
+        "checkedAt": "2026-12-30T14:27:36.816Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-mazda-rx-3-hw-compact-kings-series-die-cast-model-turquoise-25045658zzsq.webp",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -1226,7 +1241,7 @@
         "productId": "firstcry-mazda-rx-3-25045658",
         "productName": "Hot Wheels Mazda RX-3 (Turquoise) HW Compact Kings",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.662Z",
+        "checkedAt": "2026-12-30T14:27:37.972Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1235,24 +1250,24 @@
         "productId": "firstcry-mazda-rx-3-25045658",
         "productName": "Hot Wheels Mazda RX-3 (Turquoise) HW Compact Kings",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.662Z",
+        "checkedAt": "2026-12-30T14:27:37.972Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 228
+    "consecutiveOutOfStock": 229
   },
   "firstcry-64-lincoln-continental-25045679": {
     "productId": "firstcry-64-lincoln-continental-25045679",
     "productName": "Hot Wheels '64 Lincoln Continental (Purple)",
-    "lastCheck": "2026-12-30T13:37:40.522Z",
+    "lastCheck": "2026-12-30T14:27:37.607Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-64-lincoln-continental-25045679",
         "productName": "Hot Wheels '64 Lincoln Continental (Purple)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.445Z",
+        "checkedAt": "2026-12-30T14:27:35.690Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1261,17 +1276,19 @@
         "productId": "firstcry-64-lincoln-continental-25045679",
         "productName": "Hot Wheels '64 Lincoln Continental (Purple)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.445Z",
+        "checkedAt": "2026-12-30T14:27:35.690Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-64-lincoln-continental-25045679",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels '64 Lincoln Continental (Purple)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.488Z",
+        "checkedAt": "2026-12-30T14:27:36.073Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-64-lincoln-continental-die-cast-model-best-in-class-series-38-250-purple-25045679zzsq.jpg",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -1280,7 +1297,7 @@
         "productId": "firstcry-64-lincoln-continental-25045679",
         "productName": "Hot Wheels '64 Lincoln Continental (Purple)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.522Z",
+        "checkedAt": "2026-12-30T14:27:37.607Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1289,24 +1306,24 @@
         "productId": "firstcry-64-lincoln-continental-25045679",
         "productName": "Hot Wheels '64 Lincoln Continental (Purple)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.522Z",
+        "checkedAt": "2026-12-30T14:27:37.607Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 228
+    "consecutiveOutOfStock": 229
   },
   "flipkart-land-cruiser-premium": {
     "productId": "flipkart-land-cruiser-premium",
     "productName": "Hot Wheels Premium 2024 Toyota Land Cruiser",
-    "lastCheck": "2026-12-30T13:37:42.097Z",
+    "lastCheck": "2026-12-30T14:27:40.362Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "flipkart-land-cruiser-premium",
         "productName": "Hot Wheels Premium 2024 Toyota Land Cruiser",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.383Z",
+        "checkedAt": "2026-12-30T14:27:37.504Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1315,7 +1332,7 @@
         "productId": "flipkart-land-cruiser-premium",
         "productName": "Hot Wheels Premium 2024 Toyota Land Cruiser",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.383Z",
+        "checkedAt": "2026-12-30T14:27:37.504Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1324,7 +1341,7 @@
         "productId": "flipkart-land-cruiser-premium",
         "productName": "Hot Wheels Premium 2024 Toyota Land Cruiser",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.383Z",
+        "checkedAt": "2026-12-30T14:27:37.504Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1333,7 +1350,7 @@
         "productId": "flipkart-land-cruiser-premium",
         "productName": "Hot Wheels Premium 2024 Toyota Land Cruiser",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.383Z",
+        "checkedAt": "2026-12-30T14:27:37.504Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1342,25 +1359,26 @@
         "productId": "flipkart-land-cruiser-premium",
         "productName": "Hot Wheels Premium 2024 Toyota Land Cruiser",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.384Z",
-        "stockLevel": "unknown",
-        "error": "Flipkart blocked the request or returned a verification page"
+        "checkedAt": "2026-12-30T14:27:37.505Z",
+        "stockLevel": "out_of_stock",
+        "price": 544,
+        "currency": "INR"
       }
     ],
     "lastInStockCheck": "2026-12-30T11:57:54.782Z",
-    "consecutiveOutOfStock": 2
+    "consecutiveOutOfStock": 3
   },
   "flipkart-lotus-esprit-premium": {
     "productId": "flipkart-lotus-esprit-premium",
     "productName": "Hot Wheels Premium 1984 Lotus Esprit Turbo",
-    "lastCheck": "2026-12-30T13:37:42.203Z",
+    "lastCheck": "2026-12-30T14:27:40.156Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "flipkart-lotus-esprit-premium",
         "productName": "Hot Wheels Premium 1984 Lotus Esprit Turbo",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.510Z",
+        "checkedAt": "2026-12-30T14:27:37.533Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1369,7 +1387,7 @@
         "productId": "flipkart-lotus-esprit-premium",
         "productName": "Hot Wheels Premium 1984 Lotus Esprit Turbo",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.510Z",
+        "checkedAt": "2026-12-30T14:27:37.533Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1378,7 +1396,7 @@
         "productId": "flipkart-lotus-esprit-premium",
         "productName": "Hot Wheels Premium 1984 Lotus Esprit Turbo",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.510Z",
+        "checkedAt": "2026-12-30T14:27:37.533Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1387,7 +1405,7 @@
         "productId": "flipkart-lotus-esprit-premium",
         "productName": "Hot Wheels Premium 1984 Lotus Esprit Turbo",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.510Z",
+        "checkedAt": "2026-12-30T14:27:37.533Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1396,24 +1414,25 @@
         "productId": "flipkart-lotus-esprit-premium",
         "productName": "Hot Wheels Premium 1984 Lotus Esprit Turbo",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.510Z",
+        "checkedAt": "2026-12-30T14:27:37.533Z",
         "stockLevel": "unknown",
-        "error": "Flipkart blocked the request or returned a verification page"
+        "currency": "INR",
+        "error": "Could not confidently determine Flipkart stock status"
       }
     ],
-    "consecutiveOutOfStock": 228
+    "consecutiveOutOfStock": 229
   },
   "flipkart-short-1": {
     "productId": "flipkart-short-1",
     "productName": "Hot Wheels (Flipkart link 1)",
-    "lastCheck": "2026-12-30T13:37:42.491Z",
+    "lastCheck": "2026-12-30T14:27:40.538Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "flipkart-short-1",
         "productName": "Hot Wheels (Flipkart link 1)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.522Z",
+        "checkedAt": "2026-12-30T14:27:37.607Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1422,7 +1441,7 @@
         "productId": "flipkart-short-1",
         "productName": "Hot Wheels (Flipkart link 1)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.522Z",
+        "checkedAt": "2026-12-30T14:27:37.607Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1431,7 +1450,7 @@
         "productId": "flipkart-short-1",
         "productName": "Hot Wheels (Flipkart link 1)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.522Z",
+        "checkedAt": "2026-12-30T14:27:37.607Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1440,7 +1459,7 @@
         "productId": "flipkart-short-1",
         "productName": "Hot Wheels (Flipkart link 1)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.522Z",
+        "checkedAt": "2026-12-30T14:27:37.607Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1449,25 +1468,26 @@
         "productId": "flipkart-short-1",
         "productName": "Hot Wheels (Flipkart link 1)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.522Z",
+        "checkedAt": "2026-12-30T14:27:37.607Z",
         "stockLevel": "unknown",
-        "error": "Flipkart blocked the request or returned a verification page"
+        "currency": "INR",
+        "error": "Could not confidently determine Flipkart stock status"
       }
     ],
     "lastInStockCheck": "2026-12-26T10:02:31.322Z",
-    "consecutiveOutOfStock": 121
+    "consecutiveOutOfStock": 122
   },
   "flipkart-short-2": {
     "productId": "flipkart-short-2",
     "productName": "Hot Wheels (Flipkart link 2)",
-    "lastCheck": "2026-12-30T13:37:42.584Z",
+    "lastCheck": "2026-12-30T14:27:40.862Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "flipkart-short-2",
         "productName": "Hot Wheels (Flipkart link 2)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.662Z",
+        "checkedAt": "2026-12-30T14:27:37.972Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1476,7 +1496,7 @@
         "productId": "flipkart-short-2",
         "productName": "Hot Wheels (Flipkart link 2)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.662Z",
+        "checkedAt": "2026-12-30T14:27:37.972Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1485,7 +1505,7 @@
         "productId": "flipkart-short-2",
         "productName": "Hot Wheels (Flipkart link 2)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.662Z",
+        "checkedAt": "2026-12-30T14:27:37.972Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1494,7 +1514,7 @@
         "productId": "flipkart-short-2",
         "productName": "Hot Wheels (Flipkart link 2)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.662Z",
+        "checkedAt": "2026-12-30T14:27:37.972Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1503,25 +1523,26 @@
         "productId": "flipkart-short-2",
         "productName": "Hot Wheels (Flipkart link 2)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.662Z",
+        "checkedAt": "2026-12-30T14:27:37.972Z",
         "stockLevel": "unknown",
-        "error": "Flipkart blocked the request or returned a verification page"
+        "currency": "INR",
+        "error": "Could not confidently determine Flipkart stock status"
       }
     ],
     "lastInStockCheck": "2026-12-29T21:40:53.361Z",
-    "consecutiveOutOfStock": 21
+    "consecutiveOutOfStock": 22
   },
   "flipkart-short-3": {
     "productId": "flipkart-short-3",
     "productName": "Hot Wheels (Flipkart link 3)",
-    "lastCheck": "2026-12-30T13:37:43.623Z",
+    "lastCheck": "2026-12-30T14:27:42.485Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "flipkart-short-3",
         "productName": "Hot Wheels (Flipkart link 3)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.097Z",
+        "checkedAt": "2026-12-30T14:27:40.156Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1530,7 +1551,7 @@
         "productId": "flipkart-short-3",
         "productName": "Hot Wheels (Flipkart link 3)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.097Z",
+        "checkedAt": "2026-12-30T14:27:40.156Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1539,7 +1560,7 @@
         "productId": "flipkart-short-3",
         "productName": "Hot Wheels (Flipkart link 3)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.097Z",
+        "checkedAt": "2026-12-30T14:27:40.156Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1548,7 +1569,7 @@
         "productId": "flipkart-short-3",
         "productName": "Hot Wheels (Flipkart link 3)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.097Z",
+        "checkedAt": "2026-12-30T14:27:40.156Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1557,24 +1578,25 @@
         "productId": "flipkart-short-3",
         "productName": "Hot Wheels (Flipkart link 3)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.097Z",
-        "stockLevel": "unknown",
-        "error": "Flipkart blocked the request or returned a verification page"
+        "checkedAt": "2026-12-30T14:27:40.156Z",
+        "stockLevel": "out_of_stock",
+        "price": 899,
+        "currency": "INR"
       }
     ],
-    "consecutiveOutOfStock": 228
+    "consecutiveOutOfStock": 229
   },
   "flipkart-short-4": {
     "productId": "flipkart-short-4",
     "productName": "Hot Wheels (Flipkart link 4)",
-    "lastCheck": "2026-12-30T13:37:43.685Z",
+    "lastCheck": "2026-12-30T14:27:42.815Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "flipkart-short-4",
         "productName": "Hot Wheels (Flipkart link 4)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.203Z",
+        "checkedAt": "2026-12-30T14:27:40.362Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1583,7 +1605,7 @@
         "productId": "flipkart-short-4",
         "productName": "Hot Wheels (Flipkart link 4)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.203Z",
+        "checkedAt": "2026-12-30T14:27:40.362Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1592,7 +1614,7 @@
         "productId": "flipkart-short-4",
         "productName": "Hot Wheels (Flipkart link 4)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.203Z",
+        "checkedAt": "2026-12-30T14:27:40.362Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1601,7 +1623,7 @@
         "productId": "flipkart-short-4",
         "productName": "Hot Wheels (Flipkart link 4)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.203Z",
+        "checkedAt": "2026-12-30T14:27:40.362Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1610,24 +1632,25 @@
         "productId": "flipkart-short-4",
         "productName": "Hot Wheels (Flipkart link 4)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.203Z",
-        "stockLevel": "unknown",
-        "error": "Flipkart blocked the request or returned a verification page"
+        "checkedAt": "2026-12-30T14:27:40.362Z",
+        "stockLevel": "out_of_stock",
+        "price": 177,
+        "currency": "INR"
       }
     ],
-    "consecutiveOutOfStock": 228
+    "consecutiveOutOfStock": 229
   },
   "firstcry-mclaren-f1-25045642": {
     "productId": "firstcry-mclaren-f1-25045642",
     "productName": "Hot Wheels McLaren F1 (HW Fan Driven, Royal Blue)",
-    "lastCheck": "2026-12-30T13:37:40.383Z",
+    "lastCheck": "2026-12-30T14:27:37.533Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-mclaren-f1-25045642",
         "productName": "Hot Wheels McLaren F1 (HW Fan Driven, Royal Blue)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.302Z",
+        "checkedAt": "2026-12-30T14:27:35.552Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1636,17 +1659,19 @@
         "productId": "firstcry-mclaren-f1-25045642",
         "productName": "Hot Wheels McLaren F1 (HW Fan Driven, Royal Blue)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.302Z",
+        "checkedAt": "2026-12-30T14:27:35.552Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-mclaren-f1-25045642",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels McLaren F1 (HW Fan Driven, Royal Blue)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:39.346Z",
+        "checkedAt": "2026-12-30T14:27:35.873Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-mclaren-f1hw-fan-driven-series-die-cast-mode-royal-blue-25045642zzsq.jpg",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -1655,7 +1680,7 @@
         "productId": "firstcry-mclaren-f1-25045642",
         "productName": "Hot Wheels McLaren F1 (HW Fan Driven, Royal Blue)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.383Z",
+        "checkedAt": "2026-12-30T14:27:37.533Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1664,24 +1689,24 @@
         "productId": "firstcry-mclaren-f1-25045642",
         "productName": "Hot Wheels McLaren F1 (HW Fan Driven, Royal Blue)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:40.383Z",
+        "checkedAt": "2026-12-30T14:27:37.533Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 193
+    "consecutiveOutOfStock": 194
   },
   "flipkart-lamborghini-veneno-vpahsds2": {
     "productId": "flipkart-lamborghini-veneno-vpahsds2",
     "productName": "Hot Wheels Lamborghini Veneno (Flipkart)",
-    "lastCheck": "2026-12-30T13:37:43.748Z",
+    "lastCheck": "2026-12-30T14:27:42.681Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "flipkart-lamborghini-veneno-vpahsds2",
         "productName": "Hot Wheels Lamborghini Veneno (Flipkart)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.491Z",
+        "checkedAt": "2026-12-30T14:27:40.538Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1690,7 +1715,7 @@
         "productId": "flipkart-lamborghini-veneno-vpahsds2",
         "productName": "Hot Wheels Lamborghini Veneno (Flipkart)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.491Z",
+        "checkedAt": "2026-12-30T14:27:40.538Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1699,7 +1724,7 @@
         "productId": "flipkart-lamborghini-veneno-vpahsds2",
         "productName": "Hot Wheels Lamborghini Veneno (Flipkart)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.491Z",
+        "checkedAt": "2026-12-30T14:27:40.538Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1708,7 +1733,7 @@
         "productId": "flipkart-lamborghini-veneno-vpahsds2",
         "productName": "Hot Wheels Lamborghini Veneno (Flipkart)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.491Z",
+        "checkedAt": "2026-12-30T14:27:40.538Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1717,24 +1742,25 @@
         "productId": "flipkart-lamborghini-veneno-vpahsds2",
         "productName": "Hot Wheels Lamborghini Veneno (Flipkart)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.491Z",
+        "checkedAt": "2026-12-30T14:27:40.538Z",
         "stockLevel": "unknown",
-        "error": "Flipkart blocked the request or returned a verification page"
+        "currency": "INR",
+        "error": "Could not confidently determine Flipkart stock status"
       }
     ],
-    "consecutiveOutOfStock": 26
+    "consecutiveOutOfStock": 27
   },
   "firstcry-ford-maverick-custom-25045681": {
     "productId": "firstcry-ford-maverick-custom-25045681",
     "productName": "Hot Wheels '22 Ford Maverick Custom (Maroon)",
-    "lastCheck": "2026-12-30T13:37:43.710Z",
+    "lastCheck": "2026-12-30T14:27:43.273Z",
     "results": [
       {
         "platform": "blinkit",
         "productId": "firstcry-ford-maverick-custom-25045681",
         "productName": "Hot Wheels '22 Ford Maverick Custom (Maroon)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.584Z",
+        "checkedAt": "2026-12-30T14:27:40.862Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1743,17 +1769,19 @@
         "productId": "firstcry-ford-maverick-custom-25045681",
         "productName": "Hot Wheels '22 Ford Maverick Custom (Maroon)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.584Z",
+        "checkedAt": "2026-12-30T14:27:40.862Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
       {
         "platform": "firstcry",
         "productId": "firstcry-ford-maverick-custom-25045681",
-        "productName": "Access Denied",
+        "productName": "Hot Wheels '22 Ford Maverick Custom (Maroon)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:42.651Z",
+        "checkedAt": "2026-12-30T14:27:41.188Z",
         "stockLevel": "unknown",
+        "imageUrl": "https://cdn.fcglcdn.com/brainbees/images/products/zoom/hot-wheels-22-ford-maverick-custom-personnalise-die-cast-car-maroon-25045681zzsq.webp",
+        "price": 99,
         "currency": "INR",
         "error": "Could not determine stock status from page"
       },
@@ -1762,7 +1790,7 @@
         "productId": "firstcry-ford-maverick-custom-25045681",
         "productName": "Hot Wheels '22 Ford Maverick Custom (Maroon)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:43.710Z",
+        "checkedAt": "2026-12-30T14:27:43.273Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       },
@@ -1771,11 +1799,11 @@
         "productId": "firstcry-ford-maverick-custom-25045681",
         "productName": "Hot Wheels '22 Ford Maverick Custom (Maroon)",
         "available": false,
-        "checkedAt": "2026-12-30T13:37:43.710Z",
+        "checkedAt": "2026-12-30T14:27:43.273Z",
         "stockLevel": "unknown",
         "error": "No URL configured for this platform"
       }
     ],
-    "consecutiveOutOfStock": 26
+    "consecutiveOutOfStock": 27
   }
 }
